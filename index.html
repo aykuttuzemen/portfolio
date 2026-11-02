@@ -4,7 +4,39 @@
   <meta http-equiv="Content-Security-Policy" content="frame-src https://www.youtube.com https://www.youtube-nocookie.com 'self';">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aykut Tüzemen — Motion Designer & AI Creator</title>
+<title>Alpagut Aykut Tüzemen — AI Artist, Video Editor & Motion Designer</title>
+<meta name="description" content="Alpagut Aykut Tüzemen — 7+ yıllık deneyime sahip AI Artist, Video Editor ve Motion Designer. Yapay zekâ destekli gerçekçi ve 3D masal, reklam ve belgesel video projeleri.">
+<meta name="author" content="Alpagut Aykut Tüzemen">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="canonical" href="https://aykuttuzemen.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff6b35'/%3E%3Cstop offset='1' stop-color='%23ff3d6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='26' text-anchor='middle' fill='url(%23g)'%3EAAT%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aykuttuzemen.com/">
+<meta property="og:site_name" content="Aykut Tüzemen">
+<meta property="og:title" content="Alpagut Aykut Tüzemen — AI Artist & Video Editor">
+<meta property="og:description" content="Yapay zekâ destekli gerçekçi ve 3D masal, reklam ve belgesel video projeleri. 7+ yıl motion design deneyimi.">
+<meta property="og:image" content="https://aykuttuzemen.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Alpagut Aykut Tüzemen — AI Artist &amp; Video Editor">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Alpagut Aykut Tüzemen — AI Artist & Video Editor">
+<meta name="twitter:description" content="Yapay zekâ destekli gerçekçi ve 3D masal, reklam ve belgesel video projeleri.">
+<meta name="twitter:image" content="https://aykuttuzemen.com/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Alpagut Aykut Tüzemen",
+  "url": "https://aykuttuzemen.com/",
+  "jobTitle": "AI Artist & Video Editor",
+  "worksFor": { "@type": "Organization", "name": "Adisebaba Animasyon" },
+  "alumniOf": "Maltepe Üniversitesi",
+  "sameAs": ["https://www.linkedin.com/in/alpagut-aykut-t%C3%BCzemen-107927b5/", "https://www.youtube.com/@bidakkadanlat"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
 <style>
@@ -226,211 +258,6 @@
     text-transform: uppercase;
   }
 
-  /* SECTION LOCK */
-  .section-locked {
-    display: none;
-  }
-  .section-locked.unlocked {
-    display: block;
-    animation: sectionReveal 0.8s cubic-bezier(0.16,1,0.3,1) both;
-  }
-  @keyframes sectionReveal {
-    from { opacity: 0; transform: translateY(40px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-
-  /* HUD mission indicator */
-  .mission-hud {
-    position: fixed;
-    bottom: 32px;
-    right: 32px;
-    z-index: 50;
-    display: flex;
-    flex-direction: column;
-    gap: 2px;
-    pointer-events: none;
-    opacity: 0;
-    transition: opacity 0.5s;
-    background: rgba(8,8,8,0.9);
-    border: 1px solid rgba(255,107,53,0.2);
-    border-radius: 3px;
-    padding: 14px 18px;
-    backdrop-filter: blur(16px);
-    min-width: 200px;
-  }
-  .mission-hud.visible { opacity: 1; }
-
-  /* HUD Top - Level & XP */
-  .mission-hud-top {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 12px;
-    padding-bottom: 10px;
-    border-bottom: 1px solid rgba(255,107,53,0.15);
-  }
-  .mission-hud-player {
-    display: flex;
-    align-items: baseline;
-    gap: 3px;
-    flex-shrink: 0;
-  }
-  .mission-hud-lvl-label {
-    font-family: 'Courier New', monospace;
-    font-size: 8px;
-    letter-spacing: 1px;
-    color: var(--muted);
-  }
-  .mission-hud-lvl {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 26px;
-    background: var(--grad);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    line-height: 1;
-    transition: transform 0.3s;
-  }
-  .mission-hud-xp-wrap { flex: 1; }
-  .mission-hud-xp-bar {
-    height: 3px;
-    background: rgba(255,255,255,0.08);
-    border-radius: 2px;
-    overflow: hidden;
-    margin-bottom: 4px;
-  }
-  .mission-hud-xp-fill {
-    height: 100%;
-    width: 0%;
-    background: var(--grad);
-    border-radius: 2px;
-    transition: width 0.8s cubic-bezier(0.16,1,0.3,1);
-    box-shadow: 0 0 6px rgba(255,107,53,0.5);
-  }
-  .mission-hud-xp-text {
-    font-family: 'Courier New', monospace;
-    font-size: 9px;
-    letter-spacing: 1px;
-    color: var(--muted);
-  }
-
-  /* Mission items */
-  .mission-item {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-family: 'Courier New', monospace;
-    font-size: 10px;
-    letter-spacing: 1.5px;
-    color: rgba(255,255,255,0.2);
-    text-transform: uppercase;
-    padding: 4px 0;
-    transition: color 0.4s;
-  }
-  .mission-item.done { color: rgba(74,222,128,0.7); }
-  .mission-item.active { color: #ff6b35; }
-  .mission-dot {
-    width: 6px; height: 6px;
-    border-radius: 50%;
-    background: currentColor;
-    flex-shrink: 0;
-    transition: box-shadow 0.4s;
-  }
-  .mission-item.done .mission-dot { box-shadow: 0 0 6px rgba(74,222,128,0.6); }
-  .mission-item.active .mission-dot { box-shadow: 0 0 8px var(--accent1); animation: pulse 1.5s infinite; }
-  .mission-xp {
-    margin-left: auto;
-    font-size: 9px;
-    color: rgba(74,222,128,0.4);
-    letter-spacing: 1px;
-    transition: color 0.4s;
-  }
-  .mission-item.done .mission-xp { color: rgba(74,222,128,0.7); }
-
-  /* XP POPUP */
-  .xp-popup {
-    position: fixed;
-    right: 245px;
-    bottom: 60px;
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 28px;
-    letter-spacing: 3px;
-    color: #4ade80;
-    text-shadow: 0 0 20px rgba(74,222,128,0.6);
-    pointer-events: none;
-    z-index: 200;
-    opacity: 0;
-    transform: translateY(0);
-    transition: none;
-  }
-  .xp-popup.show {
-    animation: xpFloat 1.8s ease-out forwards;
-  }
-  @keyframes xpFloat {
-    0%   { opacity: 0; transform: translateY(0); }
-    15%  { opacity: 1; transform: translateY(-10px); }
-    70%  { opacity: 1; transform: translateY(-40px); }
-    100% { opacity: 0; transform: translateY(-60px); }
-  }
-
-
-  /* NEXT LEVEL BUTTON */
-  .next-level-wrap {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 16px;
-    padding: 40px 48px 20px;
-    max-width: 1400px;
-    margin: 0 auto;
-    width: 100%;
-    box-sizing: border-box;
-  }
-  .next-level-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    padding: 12px 28px;
-    border: 1px solid rgba(255,107,53,0.35);
-    border-radius: 2px;
-    background: transparent;
-    color: var(--accent1);
-    font-family: 'Courier New', monospace;
-    font-size: 10px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    cursor: pointer;
-    transition: all 0.3s;
-    position: relative;
-    overflow: hidden;
-    white-space: nowrap;
-  }
-  .next-level-btn::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: var(--grad);
-    opacity: 0;
-    transition: opacity 0.3s;
-  }
-  .next-level-btn:hover {
-    border-color: var(--accent1);
-    box-shadow: 0 0 24px rgba(255,107,53,0.2);
-    letter-spacing: 4px;
-  }
-  .next-level-btn:hover::before { opacity: 0.08; }
-  .next-level-btn span { position: relative; z-index: 1; }
-  .next-level-icon {
-    position: relative;
-    z-index: 1;
-    font-size: 16px;
-    animation: arrowPulse 1.2s ease-in-out infinite;
-  }
-  @keyframes arrowPulse {
-    0%,100% { transform: translateX(0); }
-    50% { transform: translateX(5px); }
-  }
-  .next-level-btn:hover .next-level-icon { animation: none; }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; cursor: none !important; }
 
   html { scroll-behavior: smooth; }
@@ -590,6 +417,9 @@
     transition: transform 0.25s;
     transform-origin: left;
   }
+  @media (max-width: 1100px) { .nav-logo-tag { display: none; } .nav-links a { padding: 0 14px; } }
+  html { scroll-behavior: smooth; }
+  section[id], footer[id] { scroll-margin-top: 56px; }
   .nav-links li:hover a::after,
   .nav-links a.active-link::after { transform: scaleX(1); }
 
@@ -1163,15 +993,6 @@
 
 
 
-  .skill-sub-title {
-    font-family: 'Courier New', monospace;
-    font-size: 9px;
-    letter-spacing: 2px;
-    color: rgba(255,107,53,0.35);
-    text-transform: uppercase;
-    margin: 14px 0 6px;
-    padding-left: 2px;
-  }
   .skill-group-title {
     font-family: 'Courier New', monospace;
     font-size: 10px;
@@ -1182,230 +1003,275 @@
   }
 
   .skills-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: start;
-    gap: 48px;
     margin-top: 60px;
     width: 100%;
   }
 
-  /* Skill tags cloud (replaces orbit) */
-  .skill-orb-wrap {
-    position: relative;
-    width: 420px;
-    height: 420px;
-    aspect-ratio: 1;
-    justify-self: center;
+  /* Services — what I do */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
   }
-  .skill-orb-scene {
-    width: 100%; height: 100%;
+  .service-card {
     position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .skill-center {
-    width: 90px; height: 90px;
-    border-radius: 50%;
-    background: radial-gradient(circle at 35% 35%, #1e1e1e, #0a0a0a);
-    border: 1px solid var(--border);
     display: flex;
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    z-index: 4;
-    position: relative;
-  }
-  .skill-center-num {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 32px;
-    background: var(--grad);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    line-height: 1;
-  }
-  .skill-center-label {
-    font-size: 8px;
-    letter-spacing: 2px;
-    color: var(--muted);
-    text-transform: uppercase;
-  }
-
-  /* Orbit tracks */
-  .skill-orbit {
-    position: absolute;
-    border-radius: 50%;
-    border: 1px dashed rgba(255,255,255,0.06);
-  }
-  .skill-orbit-1 { width: 40%; height: 40%; }
-  .skill-orbit-2 { width: 68%; height: 68%; }
-  .skill-orbit-3 { width: 96%; height: 96%; }
-
-  /* Orbit rings — each ring rotates as a whole, nodes stay readable */
-  .snode-ring {
-    position: absolute;
-    border-radius: 50%;
-  }
-  .snode-ring-1 {
-    width: 40%; height: 40%;
-    animation: spin 20s linear infinite;
-  }
-  .snode-ring-2 {
-    width: 68%; height: 68%;
-    animation: spin 30s linear infinite reverse;
-  }
-  .snode-ring-3 {
-    width: 96%; height: 96%;
-    animation: spin 40s linear infinite;
-  }
-
-  /* Nodes positioned on ring edge via rotate + translateX */
-  .snode-ring .snode {
-    position: absolute;
-    top: 50%; left: 50%;
-    margin: -14px 0 0 -14px;
-    background: var(--surface);
+    gap: 10px;
+    padding: 24px 22px 20px;
     border: 1px solid var(--border);
-    border-radius: 20px;
-    padding: 4px 10px;
-    font-size: 10px;
-    color: var(--muted);
-    white-space: nowrap;
-    transition: border-color 0.3s, color 0.3s, background 0.3s;
-    cursor: default;
-    z-index: 3;
-  }
-  .snode-ring .snode:hover {
-    border-color: var(--accent1);
+    border-radius: 4px;
+    background: rgba(255,255,255,0.015);
     color: var(--text);
-    background: rgba(255,107,53,0.08);
+    text-decoration: none;
+    overflow: hidden;
+    transition: border-color 0.3s, background 0.3s, transform 0.3s;
   }
-  .snode-dot {
-    display: inline-block;
-    width: 5px; height: 5px;
-    border-radius: 50%;
-    margin-right: 5px;
-    vertical-align: middle;
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--grad);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s cubic-bezier(0.16,1,0.3,1);
   }
-
-  /* Each node: rotate to angle → move out to edge → counter-rotate for readability */
-  /* Ring 1: radius = 20% of 420px ≈ 84px */
-  .snode-ring-1 .snode {
-    animation: counter-spin-fwd 20s linear infinite;
-    transform: rotate(var(--angle)) translateX(84px) rotate(calc(-1 * var(--angle)));
+  .service-card:hover {
+    border-color: rgba(255,107,53,0.3);
+    background: rgba(255,107,53,0.04);
+    transform: translateY(-3px);
   }
-  /* Ring 2: radius = 34% of 420px ≈ 143px */
-  .snode-ring-2 .snode {
-    animation: counter-spin-rev 30s linear infinite;
-    transform: rotate(var(--angle)) translateX(143px) rotate(calc(-1 * var(--angle)));
-  }
-  /* Ring 3: radius = 48% of 420px ≈ 202px */
-  .snode-ring-3 .snode {
-    animation: counter-spin-fwd 40s linear infinite;
-    transform: rotate(var(--angle)) translateX(202px) rotate(calc(-1 * var(--angle)));
-  }
-
-  @keyframes counter-spin-fwd {
-    from { transform: rotate(var(--angle)) translateX(var(--orbit-r)) rotate(calc(-1 * var(--angle) + 0deg)); }
-    to   { transform: rotate(var(--angle)) translateX(var(--orbit-r)) rotate(calc(-1 * var(--angle) - 360deg)); }
-  }
-  @keyframes counter-spin-rev {
-    from { transform: rotate(var(--angle)) translateX(var(--orbit-r)) rotate(calc(-1 * var(--angle) + 0deg)); }
-    to   { transform: rotate(var(--angle)) translateX(var(--orbit-r)) rotate(calc(-1 * var(--angle) + 360deg)); }
-  }
-
-  @media (max-width: 768px) {
-    .skill-orb-wrap { width: 300px; height: 300px; margin: 0 auto; }
-    .snode-ring .snode { font-size: 9px; padding: 3px 8px; }
-    .snode-ring-1 .snode { transform: rotate(var(--angle)) translateX(60px) rotate(calc(-1 * var(--angle))); }
-    .snode-ring-2 .snode { transform: rotate(var(--angle)) translateX(102px) rotate(calc(-1 * var(--angle))); }
-    .snode-ring-3 .snode { transform: rotate(var(--angle)) translateX(144px) rotate(calc(-1 * var(--angle))); }
-  }
-  .skill-categories {
-    width: 100%;
-    max-width: 960px;
-    margin: 0 auto;
-  }
-  .skill-two-col {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0 80px;
-    align-items: start;
-  }
-  .skill-col { display: flex; flex-direction: column; }
-  .skill-lang-row {
-    margin-top: 36px;
-    padding-top: 28px;
-    border-top: 1px solid rgba(255,107,53,0.08);
-  }
-  .skill-lang-cols {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0 80px;
-    margin-top: 8px;
-  }
-  .skill-group-full { grid-column: 1 / -1; }
-  /* Skill Orb — left side */
-  /* Skill categories */
-  .skill-categories { display: flex; flex-direction: column; gap: 28px; }
-
-  .skill-cat {}
-  .skill-cat-header {
+  .service-card:hover::before { transform: scaleX(1); }
+  .service-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 10px;
   }
-  .skill-cat-name {
-    font-size: 12px;
+  .service-icon {
+    width: 40px; height: 40px;
+    border: 1px solid rgba(255,107,53,0.25);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,107,53,0.06);
+  }
+  .service-num {
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
     letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--text);
-    font-weight: 500;
+    color: rgba(255,107,53,0.45);
   }
-  .skill-cat-pct {
+  .service-title {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 20px;
+    font-size: 26px;
+    letter-spacing: 1.5px;
+    line-height: 1;
+    margin-top: 6px;
+  }
+  .service-desc {
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--muted);
+    flex: 1;
+  }
+  .service-link {
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--accent1);
+    opacity: 0.7;
+    transition: opacity 0.3s;
+  }
+  .service-card:hover .service-link { opacity: 1; }
+
+  /* Pipeline — how I work */
+  .pipeline {
+    margin-top: 72px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,107,53,0.08);
+  }
+  .pipeline-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+  .pipeline-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 34px;
+    letter-spacing: 1.5px;
+  }
+  .pipeline-title span {
     background: var(--grad);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
-  .skill-bar-track {
-    width: 100%;
-    height: 3px;
-    background: var(--border);
-    border-radius: 2px;
-    overflow: hidden;
-  }
-  .skill-bar-fill {
-    height: 100%;
-    border-radius: 2px;
-    background: var(--grad);
-    width: 0;
-    transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-  .skill-bar-fill.animate { width: var(--w); }
-  .skill-cat-tools {
-    margin-top: 8px;
+  .pipeline-legend {
     display: flex;
-    gap: 6px;
-    flex-wrap: wrap;
+    gap: 18px;
+    font-size: 12px;
+    color: var(--muted);
   }
-  .skill-tool {
-    padding: 3px 10px;
+  .pipeline-legend i {
+    display: inline-block;
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .pipeline-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    counter-reset: step;
+  }
+  .pipe-step {
+    position: relative;
+    padding: 22px 20px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: rgba(255,255,255,0.015);
+  }
+  .pipe-step:not(:last-child)::after {
+    content: '→';
+    position: absolute;
+    right: -13px;
+    top: 26px;
+    width: 12px;
+    text-align: center;
+    color: var(--accent1);
+    font-size: 14px;
+    z-index: 2;
+  }
+  .pipe-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+    line-height: 1;
+    background: var(--grad);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    opacity: 0.9;
+  }
+  .pipe-name {
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 500;
+    margin: 8px 0 6px;
+  }
+  .pipe-desc {
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--muted);
+    margin-bottom: 14px;
+  }
+  .pipe-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tool-chip {
+    padding: 4px 10px;
     border: 1px solid var(--border);
     border-radius: 20px;
-    font-size: 11px;
-    color: #555;
-    letter-spacing: 0.3px;
-    transition: all 0.3s;
+    font-size: 11.5px;
+    color: rgba(240,237,232,0.75);
+    white-space: nowrap;
+    transition: border-color 0.3s, color 0.3s;
   }
-  .skill-tool:hover { border-color: rgba(255,107,53,0.3); color: var(--muted); }
+  .tool-chip:hover { border-color: rgba(255,107,53,0.35); color: var(--text); }
+  .tool-chip.daily { border-color: rgba(255,107,53,0.4); color: var(--text); background: rgba(255,107,53,0.07); }
+  .tool-chip .chip-badge {
+    margin-left: 6px;
+    padding: 1px 6px;
+    border-radius: 10px;
+    background: var(--grad);
+    color: #0a0a0a;
+    font-size: 9.5px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
 
+  .skill-lang-row {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .skill-lang-row .skill-group-title { margin: 0; }
+  .skill-lang-row b { color: var(--text); font-weight: 500; margin-right: 6px; }
 
+  @media (max-width: 1100px) {
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .pipeline-steps { grid-template-columns: 1fr 1fr; }
+    .pipe-step:nth-child(2)::after { display: none; }
+  }
+  @media (max-width: 600px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .pipeline { margin-top: 48px; }
+    .skill-lang-row { gap: 10px 22px; }
+    .skill-lang-row .skill-group-title { width: 100%; }
+    .pipeline-steps { grid-template-columns: 1fr; gap: 22px; }
+    .pipe-step:not(:last-child)::after {
+      display: block;
+      content: '↓';
+      right: auto;
+      left: 50%;
+      top: auto;
+      bottom: -19px;
+      margin-left: -6px;
+    }
+  }
+
+  .collection-badge {
+    margin-top: 6px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Courier New', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: rgba(255,107,53,0.85);
+    border: 1px solid rgba(255,107,53,0.4);
+    padding: 6px 14px;
+    border-radius: 2px;
+    background: rgba(10,10,10,0.55);
+    backdrop-filter: blur(4px);
+  }
+  .mamaplus-video-card .card-info p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  /* Collage cover for collections of vertical videos */
+  .thumb-mosaic {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    background: #0a0a0a;
+  }
+  .thumb-tile { position: relative; overflow: hidden; }
+  .project-thumb-video .thumb-tile img {
+    width: auto;
+    height: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .project-card:hover .thumb-tile img { transform: translateX(-50%) scale(1.06); }
 
   .project-thumb-video {
     position: relative;
@@ -1882,18 +1748,28 @@
   }
   .terminal-body {
     padding: 16px 20px;
-    font-size: 12px;
-    line-height: 1.8;
-    color: rgba(255,255,255,0.7);
-    overflow-y: auto;
-    max-height: 380px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.8);
   }
   .terminal-body::-webkit-scrollbar { width: 3px; }
   .terminal-body::-webkit-scrollbar-thumb { background: rgba(255,107,53,0.3); }
   .t-line { display: block; min-height: 1.8em; }
   .t-prompt { color: var(--accent1); }
   .t-cmd { color: #fff; }
-  .t-out { color: rgba(255,255,255,0.5); }
+  .t-out { color: rgba(255,255,255,0.72); }
+  /* Experience rows: date | company + role */
+  .t-job {
+    display: grid;
+    grid-template-columns: 8.5em 1fr;
+    gap: 0 12px;
+    padding: 5px 0;
+    border-bottom: 1px dashed rgba(255,255,255,0.06);
+  }
+  .t-date { color: var(--accent1); white-space: nowrap; }
+  .t-date.now { color: #4ade80; }
+  .t-company { color: #fff; font-weight: bold; }
+  .t-role { display: block; color: rgba(255,255,255,0.55); font-size: 12.5px; }
   .t-green { color: #4ade80; }
   .t-orange { color: var(--accent1); }
   .t-cursor {
@@ -2081,53 +1957,6 @@
     text-align: center;
     margin-bottom: 32px;
   }
-  /* Section CTA message */
-  .section-cta-msg {
-    font-family: 'Courier New', monospace;
-    font-size: 11px;
-    color: #4ade80;
-    letter-spacing: 2px;
-    margin-bottom: 14px;
-    max-width: 600px;
-    padding: 8px 14px;
-    border-left: 2px solid #4ade80;
-    background: rgba(74,222,128,0.05);
-    display: inline-block;
-  }
-  /* Game over score msg */
-  .go-score-msg {
-    font-family: 'Courier New', monospace;
-    font-size: 14px;
-    color: rgba(255,255,255,0.7);
-    text-align: center;
-    margin-bottom: 24px;
-    min-height: 24px;
-    letter-spacing: 1px;
-  }
-
-  .go-title.congrats {
-    animation: none;
-    background: linear-gradient(135deg, #4ade80, #22d3ee, #4ade80);
-    background-size: 200% 200%;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    animation: congratsShimmer 2s ease infinite;
-  }
-  @keyframes congratsShimmer {
-    0% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-    100% { background-position: 0% 50%; }
-  }
-  .go-subtitle-congrats {
-    font-family: 'Courier New', monospace;
-    font-size: 13px;
-    color: #4ade80;
-    letter-spacing: 3px;
-    margin-top: 8px;
-    opacity: 0;
-    animation: fadeInUp 0.8s 0.5s forwards;
-  }
   @keyframes fadeInUp {
     from { opacity: 0; transform: translateY(10px); }
     to   { opacity: 1; transform: translateY(0); }
@@ -2195,72 +2024,7 @@
   }
 
 
-  /* STAGE PROGRESS */
-  .go-stages {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    margin-bottom: 32px;
-    text-align: left;
-  }
-  .go-stage {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding: 10px 16px;
-    border: 1px solid var(--border);
-    border-radius: 2px;
-    transition: all 0.4s;
-    font-family: 'Courier New', monospace;
-    text-decoration: none;
-    color: inherit;
-    cursor: default;
-  }
-  .go-stage.done {
-    cursor: pointer;
-  }
-  .go-stage.done:hover {
-    border-color: rgba(255,107,53,0.4) !important;
-    background: rgba(255,107,53,0.06) !important;
-    transform: translateX(4px);
-  }
-  .go-stage-icon {
-    font-size: 14px;
-    color: var(--muted);
-    transition: all 0.4s;
-    width: 16px;
-    text-align: center;
-  }
-  .go-stage-name {
-    font-size: 11px;
-    letter-spacing: 2px;
-    color: rgba(255,255,255,0.3);
-    transition: color 0.4s;
-    text-transform: uppercase;
-  }
-  .go-stage.done {
-    border-color: rgba(74,222,128,0.25);
-    background: rgba(74,222,128,0.04);
-  }
-  .go-stage.done:hover .go-stage-arrow { opacity: 1 !important; }
-  .go-stage.done .go-stage-icon {
-    color: #4ade80;
-    text-shadow: 0 0 8px #4ade80;
-  }
-  .go-stage.done .go-stage-name { color: rgba(255,255,255,0.7); }
-
-  .go-cta-locked {
-    opacity: 0.4;
-    cursor: not-allowed;
-    animation: none !important;
-    border-color: var(--border) !important;
-    color: var(--muted) !important;
-  }
-  .go-cta-locked:hover {
-    background: transparent !important;
-    box-shadow: none !important;
-  }
-  /* FOOTER — GAME OVER */
+  /* FOOTER — CONTACT */
   footer {
     border-top: 1px solid rgba(255,107,53,0.2);
     background: var(--bg);
@@ -2315,39 +2079,6 @@
     margin-top: 12px;
     margin-bottom: 40px;
   }
-  .go-score {
-    display: flex;
-    justify-content: center;
-    gap: 48px;
-    margin-bottom: 48px;
-    padding: 24px 0;
-    border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
-  }
-  .go-score-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 6px;
-  }
-  .go-score-label {
-    font-size: 10px;
-    letter-spacing: 2px;
-    color: var(--muted);
-    font-family: 'Courier New', monospace;
-  }
-  .go-score-val {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 32px;
-    color: var(--text);
-    line-height: 1;
-  }
-  .go-rank {
-    background: var(--grad);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
   .go-cta {
     display: inline-flex;
     align-items: center;
@@ -2381,6 +2112,84 @@
     letter-spacing: 2px;
     color: rgba(255,255,255,0.15);
     font-family: 'Courier New', monospace;
+  }
+
+  /* CONTACT DOCK — small icon bar shown until the contact footer is reached */
+  .contact-dock {
+    position: fixed;
+    left: 50%;
+    bottom: 20px;
+    z-index: 90;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 6px 6px 14px;
+    background: rgba(8,8,8,0.88);
+    border: 1px solid rgba(255,107,53,0.25);
+    border-radius: 40px;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%, 20px);
+    transition: opacity 0.35s, transform 0.35s;
+  }
+  .contact-dock.visible { opacity: 1; pointer-events: auto; transform: translate(-50%, 0); }
+  .dock-status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-family: 'Courier New', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.55);
+    text-transform: uppercase;
+    padding-right: 10px;
+    margin-right: 2px;
+    border-right: 1px solid rgba(255,255,255,0.08);
+    white-space: nowrap;
+  }
+  .dock-status::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: #4ade80;
+    box-shadow: 0 0 6px #4ade80;
+  }
+  .dock-link {
+    position: relative;
+    width: 36px; height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background 0.2s;
+  }
+  .dock-link svg { width: 16px; height: 16px; }
+  .dock-link:hover { background: rgba(255,107,53,0.14); }
+  .dock-link::after {
+    content: attr(aria-label);
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 4px 9px;
+    background: #111;
+    border: 1px solid rgba(255,107,53,0.25);
+    border-radius: 3px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--text);
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+  }
+  .dock-link:hover::after { opacity: 1; }
+  @media (max-width: 768px) {
+    .contact-dock { bottom: 14px; }
+    .dock-link::after { display: none; }
   }
 
   /* ANIMATIONS */
@@ -2420,6 +2229,7 @@
   /* MOBILE */
   @media (max-width: 768px) {
     nav { padding: 20px 24px; }
+    .nav-links { display: none; }
     section { padding: 72px 24px; }
     #hero { padding: 100px 24px 80px; }
     .hero-inner { grid-template-columns: 1fr; text-align: center; padding: 40px 24px; gap: 40px; }
@@ -2431,33 +2241,13 @@
     .stat-card { padding: 14px 10px; }
     .stat-num { font-size: 28px; }
 
-    .skill-categories { max-width: 100%; }
     .timeline-columns { grid-template-columns: 1fr; flex-direction: column; }
     .timeline-col:last-child { margin-left: 0; padding-left: 28px; }
     #about, #skills, #videos, #timeline { padding: 60px 20px; }
     .section-title { font-size: clamp(32px, 10vw, 60px); }
-    .mission-hud {
-      top: auto;
-      bottom: 12px;
-      right: 8px;
-      left: 8px;
-      min-width: unset;
-      padding: 8px 12px;
-      flex-direction: row;
-      flex-wrap: wrap;
-      gap: 6px 12px;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .mission-hud-title { display: none; }
-    .mission-item { font-size: 9px; letter-spacing: 1px; padding: 4px 6px; }
-    .mission-hud-top { flex-direction: row; gap: 8px; align-items: center; width: 100%; }
-    .player-xp-bar { display: none; }
-    .mission-item-xp { display: none; }
-    .next-level-wrap { padding: 40px 0 20px; }
-    .section-cta-msg { font-size: 11px; }
     .terminal-box { min-height: 200px; }
-    .go-stats { grid-template-columns: 1fr 1fr; }
+    .terminal-body { font-size: 12.5px; padding: 14px 16px; }
+    .t-job { grid-template-columns: 7.5em 1fr; gap: 0 8px; }
     .splash-how { gap: 8px; }
     .splash-how-arrow { display: none; }
     footer { flex-direction: column; gap: 8px; text-align: center; }
@@ -2472,9 +2262,8 @@
     .filter-bar { gap: 6px; }
     .filter-btn { padding: 6px 14px; font-size: 11px; letter-spacing: 1px; }
 
-    .skill-two-col { grid-template-columns: 1fr; gap: 24px; }
-    .skill-lang-cols { grid-template-columns: 1fr; gap: 16px; }
-    .skills-layout { grid-template-columns: 1fr; }
+    .skills-layout { margin-top: 36px; }
+    #skills { overflow-x: clip; }
   }
   @media (max-width: 480px) {
     .about-body { gap: 30px; }
@@ -2680,7 +2469,7 @@
   <div class="splash-scan"></div>
   <div class="splash-glow"></div>
   <div class="splash-content">
-    <div class="splash-label">— Portfolyo v1.0 —</div>
+    <div class="splash-label">— Portfolyo v2.0 —</div>
     <div class="splash-title">
       <span class="line1">ALPAGUT AYKUT</span>
       <span class="line2">T<span class="u-umlaut">U</span>ZEMEN</span>
@@ -2689,7 +2478,7 @@
       <span class="splash-role">AI ARTIST &amp; VIDEO EDITOR</span>
       <span class="splash-role">MOTION DESIGNER</span>
     </div>
-    <button class="splash-btn" id="splash-btn"><span data-tr="OYUNA BAŞLA" data-en="START GAME">OYUNA BAŞLA</span></button>
+    <button class="splash-btn" id="splash-btn"><span data-tr="PORTFOLYOYA GİR" data-en="ENTER PORTFOLIO">PORTFOLYOYA GİR</span></button>
 
     <!-- Loading overlay - shown on click -->
     <div class="splash-loading" id="splash-loading">
@@ -2701,31 +2490,8 @@
     </div>
   </div>
   <div class="splash-coords">INPUT: IMAGE → OUTPUT: VIDEO</div>
-  <div class="splash-version">© 2025 AAT</div>
+  <div class="splash-version">© 2026 AAT</div>
 </div>
-
-<!-- MISSION HUD -->
-<div class="mission-hud" id="mission-hud">
-  <div class="mission-hud-top">
-    <div class="mission-hud-player">
-      <span class="mission-hud-lvl-label">LVL</span>
-      <span class="mission-hud-lvl" id="hud-level">1</span>
-    </div>
-    <div class="mission-hud-xp-wrap">
-      <div class="mission-hud-xp-bar">
-        <div class="mission-hud-xp-fill" id="hud-xp-fill"></div>
-      </div>
-      <span class="mission-hud-xp-text" id="hud-xp-text">0 XP</span>
-    </div>
-  </div>
-  <div class="mission-item" data-mission="about" data-xp="150"><div class="mission-dot"></div><span data-tr="Hakkımda" data-en="About">Hakkımda</span><span class="mission-xp">+150 XP</span></div>
-  <div class="mission-item" data-mission="skills" data-xp="200"><div class="mission-dot"></div><span data-tr="Beceriler" data-en="Skills">Beceriler</span><span class="mission-xp">+200 XP</span></div>
-  <div class="mission-item" data-mission="videos" data-xp="250"><div class="mission-dot"></div><span data-tr="Çalışmalar" data-en="Work">Çalışmalar</span><span class="mission-xp">+250 XP</span></div>
-  <div class="mission-item" data-mission="timeline" data-xp="300"><div class="mission-dot"></div><span data-tr="Deneyim" data-en="Experience">Deneyim</span><span class="mission-xp">+300 XP</span></div>
-</div>
-
-<!-- XP POPUP -->
-<div class="xp-popup" id="xp-popup"></div>
 
 <div id="cursor"></div>
 <div id="cursor-ring"></div>
@@ -2740,7 +2506,13 @@
     <span class="nav-logo-tag" data-tr="AI ARTIST & VIDEO EDITOR" data-en="AI ARTIST & VIDEO EDITOR">AI ARTIST & VIDEO EDITOR</span>
   </div>
 
-
+  <ul class="nav-links">
+    <li><a href="#about" data-index="01" data-tr="Hakkımda" data-en="About">Hakkımda</a></li>
+    <li><a href="#skills" data-index="02" data-tr="Beceriler" data-en="Skills">Beceriler</a></li>
+    <li><a href="#videos" data-index="03" data-tr="Projeler" data-en="Work">Projeler</a></li>
+    <li><a href="#timeline" data-index="04" data-tr="Kariyer" data-en="Career">Kariyer</a></li>
+    <li><a href="#contact" data-index="05" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+  </ul>
 
   <!-- Right cluster -->
   <div class="nav-right">
@@ -2816,7 +2588,7 @@
 </section>
 
 <!-- ABOUT -->
-<section id="about" class="section-locked">
+<section id="about">
   <div class="about-container">
 
     <!-- TOP: Title + intro full width -->
@@ -2831,11 +2603,11 @@
       <!-- COL 1: Bio text -->
       <div class="about-bio fade-up">
         <div class="about-bio-tag" data-tr="// BİO" data-en="// BIO">// BİO</div>
-        <p data-tr="Aykut. Maltepe Üniversitesi Güzel Sanatlar Fakültesi Çizgi Film ve Animasyon Bölümü'nü tam burslu tamamladım. Sinema alanında yüksek lisans eğitimime devam ediyorum." data-en="Aykut. Completed Animation & Cartoon Design at Maltepe University on full scholarship. Currently pursuing a Master's in Cinema.">
-          Aykut. Maltepe Üniversitesi Güzel Sanatlar Fakültesi Çizgi Film ve Animasyon Bölümü'nü tam burslu tamamladım. Sinema alanında yüksek lisans eğitimime devam ediyorum.
+        <p data-tr="Ben Alpagut Aykut Tüzemen. Maltepe Üniversitesi Güzel Sanatlar Fakültesi Çizgi Film ve Animasyon Bölümü'nü tam burslu tamamladım." data-en="I'm Alpagut Aykut Tüzemen. I graduated from Maltepe University's Faculty of Fine Arts, Animation &amp; Cartoon Design department on a full scholarship.">
+          Ben Alpagut Aykut Tüzemen. Maltepe Üniversitesi Güzel Sanatlar Fakültesi Çizgi Film ve Animasyon Bölümü'nü tam burslu tamamladım.
         </p>
-        <p data-tr="Motion designer olarak 5 yıllık deneyime sahibim. 1,5–2 yıldır yapay zekâ destekli prodüksiyon süreçlerinde uzmanlaşarak realistic/3D masal projeleri üretiyor; görsel geliştirme, animasyon ve kurgu dahil üretimin tüm aşamalarında görev alıyorum." data-en="5 years of motion design experience. Specializing in AI-assisted production for 1.5–2 years, creating realistic/3D fairy tale projects across all production stages.">
-          Motion designer olarak 5 yıllık deneyime sahibim. 1,5–2 yıldır yapay zekâ destekli prodüksiyon süreçlerinde uzmanlaşarak realistic/3D masal projeleri üretiyor; görsel geliştirme, animasyon ve kurgu dahil üretimin tüm aşamalarında görev alıyorum.
+        <p data-tr="7 yılı aşkın motion design deneyimine sahibim. Son 3 yıldır yapay zekâ destekli prodüksiyon süreçlerinde uzmanlaşarak gerçekçi ve 3D masal projeleri üretiyor; görsel geliştirme, animasyon ve kurgu dahil üretimin tüm aşamalarında görev alıyorum." data-en="I have 7+ years of motion design experience. For the last 3 years I've specialized in AI-assisted production, creating realistic and 3D fairy tale projects and working across every stage — from visual development to animation and editing.">
+          7 yılı aşkın motion design deneyimine sahibim. Son 3 yıldır yapay zekâ destekli prodüksiyon süreçlerinde uzmanlaşarak gerçekçi ve 3D masal projeleri üretiyor; görsel geliştirme, animasyon ve kurgu dahil üretimin tüm aşamalarında görev alıyorum.
         </p>
 
         <!-- Stats inside bio col -->
@@ -2848,9 +2620,9 @@
             <div class="stat-num"><span class="stat-counter">0</span><span class="stat-plus">+</span></div>
             <div class="stat-label" data-tr="Proje" data-en="Projects">Proje</div>
           </div>
-          <div class="stat-card" data-target="5">
-            <div class="stat-num"><span class="stat-counter">0</span></div>
-            <div class="stat-label" data-tr="Üniversite" data-en="Uni">Üniversite</div>
+          <div class="stat-card" data-target="3">
+            <div class="stat-num"><span class="stat-counter">0</span><span class="stat-plus">+</span></div>
+            <div class="stat-label" data-tr="Yıl AI Üretim" data-en="Years in AI">Yıl AI Üretim</div>
           </div>
         </div>
       </div>
@@ -2878,17 +2650,10 @@
     </div>
   </div>
 
-  <div class="next-level-wrap">
-    <div class="section-cta-msg" data-tr="Beni tanıdın. Uzmanlık alanlarımı görmeye hazırsın." data-en="You know me now. Ready to see my expertise.">Beni tanıdın. Uzmanlık alanlarımı görmeye hazırsın.</div>
-    <button class="next-level-btn" data-next="skills">
-      <span data-tr="BÖLÜM 02 — BECERİLER" data-en="EXPLORE SKILLS — STAGE 02">BÖLÜM 02 — BECERİLER</span>
-      <span class="next-level-icon">→</span>
-    </button>
-  </div>
 </section>
 
 <!-- SKILLS -->
-<section id="skills" class="section-locked">
+<section id="skills">
   <div class="skills-wrapper">
     <div class="fade-up" style="text-align:left;">
       <div class="section-label" data-tr="02 — Beceriler" data-en="02 — Skills">02 — Beceriler</div>
@@ -2897,171 +2662,136 @@
 
     <div class="skills-layout">
 
-      <!-- LEFT: Orbital skill nodes -->
-      <div class="skill-orb-wrap fade-up">
-        <div class="skill-orb-scene">
-          <!-- Orbit tracks -->
-          <div class="skill-orbit skill-orbit-1"></div>
-          <div class="skill-orbit skill-orbit-2"></div>
-          <div class="skill-orbit skill-orbit-3"></div>
-
-          <!-- Inner orbit (2 nodes, opposite) -->
-          <div class="snode-ring snode-ring-1" style="--orbit-r:84px">
-            <div class="snode" style="--angle:0deg;--orbit-r:84px"><span class="snode-dot" style="background:#ff6b35"></span>After Effects</div>
-            <div class="snode" style="--angle:180deg;--orbit-r:84px"><span class="snode-dot" style="background:#ff3d6b"></span>Premiere Pro</div>
-          </div>
-
-          <!-- Mid orbit (3 nodes, evenly spaced) -->
-          <div class="snode-ring snode-ring-2" style="--orbit-r:143px">
-            <div class="snode" style="--angle:20deg;--orbit-r:143px"><span class="snode-dot" style="background:#ffb347"></span>Kling</div>
-            <div class="snode" style="--angle:140deg;--orbit-r:143px"><span class="snode-dot" style="background:#ff6b35"></span>Runway</div>
-            <div class="snode" style="--angle:260deg;--orbit-r:143px"><span class="snode-dot" style="background:#ff3d6b"></span>Higgsfield</div>
-          </div>
-
-          <!-- Outer orbit (4 nodes, evenly spaced) -->
-          <div class="snode-ring snode-ring-3" style="--orbit-r:202px">
-            <div class="snode" style="--angle:45deg;--orbit-r:202px"><span class="snode-dot" style="background:#ff6b35"></span>Nanobanana</div>
-            <div class="snode" style="--angle:135deg;--orbit-r:202px"><span class="snode-dot" style="background:#ffb347"></span>Veo 3.1</div>
-            <div class="snode" style="--angle:225deg;--orbit-r:202px"><span class="snode-dot" style="background:#ff3d6b"></span>Minimax</div>
-            <div class="snode" style="--angle:315deg;--orbit-r:202px"><span class="snode-dot" style="background:#ffb347"></span>Motion</div>
-          </div>
-
-          <!-- Center -->
-          <div class="skill-center">
-            <div class="skill-center-num">10+</div>
-            <div class="skill-center-label" data-tr="Yıl" data-en="Years">Yıl</div>
-          </div>
+      <!-- Services -->
+      <div class="skill-services fade-up" style="transition-delay:0.2s">
+        <div class="skill-group-title" data-tr="// NELER YAPIYORUM" data-en="// WHAT I DO">// NELER YAPIYORUM</div>
+        <div class="services-grid">
+          <a href="#videos" class="service-card" data-goto-filter="reklam">
+            <div class="service-top">
+              <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M2 15h20M7 4v16M17 4v16"/></svg></div>
+              <span class="service-num">01</span>
+            </div>
+            <div class="service-title" data-tr="AI Film & Reklam" data-en="AI Film & Commercials">AI Film & Reklam</div>
+            <p class="service-desc" data-tr="Fikirden teslime, markalar için yapay zekâ destekli reklam filmi, tanıtım ve kısa film üretimi." data-en="AI-powered commercials, promos and short films for brands, from concept to delivery.">Fikirden teslime, markalar için yapay zekâ destekli reklam filmi, tanıtım ve kısa film üretimi.</p>
+            <span class="service-link" data-tr="Örnekleri gör →" data-en="See work →">Örnekleri gör →</span>
+          </a>
+          <a href="#videos" class="service-card" data-goto-filter="masal">
+            <div class="service-top">
+              <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16a2 2 0 0 0-2-2H2z"/><path d="M22 5a2 2 0 0 0-2-2h-6a2 2 0 0 0-2 2v16a2 2 0 0 1 2-2h8z"/><path d="M17 8l.6 1.4L19 10l-1.4.6L17 12l-.6-1.4L15 10l1.4-.6z" fill="#ff6b35"/></svg></div>
+              <span class="service-num">02</span>
+            </div>
+            <div class="service-title" data-tr="AI Masal & Animasyon" data-en="AI Fairy Tales & Animation">AI Masal & Animasyon</div>
+            <p class="service-desc" data-tr="Gerçekçi ve 3D masal dizileri; bölümler boyunca tutarlı karakterler, dünyalar ve anlatım." data-en="Realistic and 3D fairy tale series with consistent characters, worlds and storytelling across episodes.">Gerçekçi ve 3D masal dizileri; bölümler boyunca tutarlı karakterler, dünyalar ve anlatım.</p>
+            <span class="service-link" data-tr="Örnekleri gör →" data-en="See work →">Örnekleri gör →</span>
+          </a>
+          <a href="#videos" class="service-card" data-goto-filter="motion">
+            <div class="service-top">
+              <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="12" r="5"/><path d="M2 8h6M2 12h5M2 16h6"/></svg></div>
+              <span class="service-num">03</span>
+            </div>
+            <div class="service-title" lang="en" data-tr="Motion Design" data-en="Motion Design">Motion Design</div>
+            <p class="service-desc" data-tr="7+ yıllık deneyimle logo animasyonu, jenerik, infografik ve sosyal medya için hareketli grafik." data-en="7+ years of logo animation, title sequences, infographics and motion graphics for social media.">7+ yıllık deneyimle logo animasyonu, jenerik, infografik ve sosyal medya için hareketli grafik.</p>
+            <span class="service-link" data-tr="Örnekleri gör →" data-en="See work →">Örnekleri gör →</span>
+          </a>
+          <a href="#videos" class="service-card" data-goto-filter="video-editing">
+            <div class="service-top">
+              <div class="service-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg></div>
+              <span class="service-num">04</span>
+            </div>
+            <div class="service-title" data-tr="Kurgu & Post-Prodüksiyon" data-en="Editing & Post-Production">Kurgu & Post-Prodüksiyon</div>
+            <p class="service-desc" data-tr="Ritim, ses ve renkle hikâyeyi toparlayan kurgu; belgesel, YouTube ve kurumsal içerikler." data-en="Editing that shapes the story through rhythm, sound and color — documentaries, YouTube and corporate content.">Ritim, ses ve renkle hikâyeyi toparlayan kurgu; belgesel, YouTube ve kurumsal içerikler.</p>
+            <span class="service-link" data-tr="Örnekleri gör →" data-en="See work →">Örnekleri gör →</span>
+          </a>
         </div>
       </div>
 
-      <!-- RIGHT: Category bars -->
-      <div class="skill-categories fade-up" style="transition-delay:0.2s">
+    </div>
 
-        <div class="skill-two-col">
-
-          <!-- SOL: Yapay Zeka Araçları -->
-          <div class="skill-col">
-            <div class="skill-group-title">// YAPAY ZEKA ARAÇLARI <span style="color:rgba(255,107,53,0.4);font-size:9px;">95%</span></div>
-
-            <!-- Genel araçlar -->
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Higgsfield</span><span class="skill-cat-pct">93%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:93%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Freepik AI</span><span class="skill-cat-pct">91%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:91%"></div></div>
-            </div>
-
-            <!-- Görsel alt başlık -->
-            <div class="skill-sub-title">— Görsel</div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Midjourney</span><span class="skill-cat-pct">96%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:96%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Nanobanana Pro</span><span class="skill-cat-pct">92%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:92%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Seedream</span><span class="skill-cat-pct">90%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:90%"></div></div>
-            </div>
-
-            <!-- Video alt başlık -->
-            <div class="skill-sub-title">— Video</div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Kling</span><span class="skill-cat-pct">95%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:95%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Google Veo</span><span class="skill-cat-pct">93%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:93%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Seedance Pro</span><span class="skill-cat-pct">91%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:91%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Heygen</span><span class="skill-cat-pct">90%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:90%"></div></div>
-            </div>
-          </div>
-
-          <!-- SAĞ: Yazılım -->
-          <div class="skill-col">
-            <div class="skill-group-title">// YAZILIM</div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">After Effects</span><span class="skill-cat-pct">80%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:80%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Premiere Pro</span><span class="skill-cat-pct">70%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:70%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Photoshop</span><span class="skill-cat-pct">70%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:70%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Illustrator</span><span class="skill-cat-pct">70%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:70%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Unreal Engine 5</span><span class="skill-cat-pct">80%</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:80%"></div></div>
-            </div>
-          </div>
-
+    <!-- Pipeline -->
+    <div class="pipeline fade-up">
+      <div class="pipeline-head">
+        <div class="pipeline-title" data-tr="Üretim <span>Hattım</span>" data-en="My <span>Pipeline</span>">Üretim <span>Hattım</span></div>
+        <div class="pipeline-legend">
+          <span><i style="background:var(--accent1)"></i><span data-tr="Günlük kullanım" data-en="Daily use">Günlük kullanım</span></span>
+          <span><i style="border:1px solid var(--muted)"></i><span data-tr="Projeye göre" data-en="Per project">Projeye göre</span></span>
         </div>
-
-        <!-- ALT: Dil -->
-        <div class="skill-lang-row">
-          <div class="skill-group-title">// DİL</div>
-          <div class="skill-lang-cols">
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">Türkçe</span><span class="skill-cat-pct">Ana Dil</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:100%"></div></div>
-            </div>
-            <div class="skill-cat">
-              <div class="skill-cat-header"><span class="skill-cat-name">İngilizce</span><span class="skill-cat-pct">B1</span></div>
-              <div class="skill-bar-track"><div class="skill-bar-fill" style="--w:55%"></div></div>
-              <div class="skill-cat-tools"><span class="skill-tag">Intermediate</span></div>
+      </div>
+      <div class="pipeline-steps">
+          <div class="pipe-step">
+            <div class="pipe-num">01</div>
+            <div class="pipe-name" data-tr="Fikir & Senaryo" data-en="Idea & Script">Fikir & Senaryo</div>
+            <p class="pipe-desc" data-tr="Konsept, senaryo, storyboard ve prompt tasarımı." data-en="Concept, script, storyboard and prompt design.">Konsept, senaryo, storyboard ve prompt tasarımı.</p>
+            <div class="pipe-tools">
+                <span class="tool-chip daily">Claude Code</span>
+                <span class="tool-chip">Midjourney</span>
             </div>
           </div>
-        </div>
-
+          <div class="pipe-step">
+            <div class="pipe-num">02</div>
+            <div class="pipe-name" data-tr="Görsel Üretim" data-en="Image Generation">Görsel Üretim</div>
+            <p class="pipe-desc" data-tr="Karakter, mekân ve stil kareleri; tutarlı görsel dil." data-en="Characters, locations and style frames with a consistent look.">Karakter, mekân ve stil kareleri; tutarlı görsel dil.</p>
+            <div class="pipe-tools">
+                <span class="tool-chip daily">Midjourney</span>
+                <span class="tool-chip daily">Nano Banana Pro</span>
+                <span class="tool-chip">Seedream</span>
+                <span class="tool-chip">Freepik AI</span>
+                <span class="tool-chip">Photoshop</span>
+                <span class="tool-chip">Illustrator</span>
+            </div>
+          </div>
+          <div class="pipe-step">
+            <div class="pipe-num">03</div>
+            <div class="pipe-name" data-tr="Animasyon & Video" data-en="Animation & Video">Animasyon & Video</div>
+            <p class="pipe-desc" data-tr="Görselleri hareketlendirme, sahne ve kamera kurgusu." data-en="Bringing frames to life with shots, motion and camera.">Görselleri hareketlendirme, sahne ve kamera kurgusu.</p>
+            <div class="pipe-tools">
+                <span class="tool-chip daily">Kling</span>
+                <span class="tool-chip daily">Veo 3.1</span>
+                <span class="tool-chip daily">Higgsfield</span>
+                <span class="tool-chip">Seedance</span>
+                <span class="tool-chip">Runway</span>
+                <span class="tool-chip">Heygen</span>
+                <span class="tool-chip">Unreal Engine 5<span class="chip-badge" data-tr="Eğitmen" data-en="Instructor">Eğitmen</span></span>
+            </div>
+          </div>
+          <div class="pipe-step">
+            <div class="pipe-num">04</div>
+            <div class="pipe-name" data-tr="Kurgu & Post" data-en="Edit & Post">Kurgu & Post</div>
+            <p class="pipe-desc" data-tr="Kurgu, motion grafik, ses ve renk; platforma göre teslim." data-en="Editing, motion graphics, sound and color; delivered per platform.">Kurgu, motion grafik, ses ve renk; platforma göre teslim.</p>
+            <div class="pipe-tools">
+                <span class="tool-chip daily">After Effects</span>
+                <span class="tool-chip daily">Premiere Pro</span>
+            </div>
+          </div>
       </div>
 
-  </div>
+      <div class="skill-lang-row">
+        <div class="skill-group-title" data-tr="// DİL" data-en="// LANGUAGES">// DİL</div>
+        <span><b data-tr="Türkçe" data-en="Turkish">Türkçe</b><span data-tr="Ana dil" data-en="Native">Ana dil</span></span>
+        <span><b data-tr="İngilizce" data-en="English">İngilizce</b><span data-tr="Orta seviye (B1)" data-en="Intermediate (B1)">Orta seviye (B1)</span></span>
+      </div>
+    </div>
+
   </div>
 
-  <div class="next-level-wrap">
-    <div class="section-cta-msg" data-tr="Uzmanlık alanlarımı da öğrendin. Artık işlerimi görebilirsin." data-en="You've learned my skills. Now you can see my work.">Uzmanlık alanlarımı da öğrendin. Artık işlerimi görebilirsin.</div>
-    <button class="next-level-btn" data-next="videos">
-      <span data-tr="BÖLÜM 03 — PROJELER" data-en="STAGE 03 — PROJECTS">BÖLÜM 03 — PROJELER</span>
-      <span class="next-level-icon">→</span>
-    </button>
-  </div>
 </section>
 
 <!-- TIMELINE / EXPERIENCE -->
 <!-- ÇALIŞMALAR -->
-<section id="videos" class="section-locked">
+<section id="videos">
   <div class="videos-wrapper">
     <div class="fade-up" style="text-align:left;">
       <div class="section-label" data-tr="03 — Seçili Çalışmalar" data-en="03 — Selected Work">03 — Seçili Çalışmalar</div>
       <h2 class="section-title" data-tr="<span>Projeler</span>" data-en="<span>Projects</span>"><span>Projeler</span></h2>
-      <div class="section-counter" data-tr="TOPLAM <span id='project-count'>10</span> PROJE" data-en="TOTAL <span>10</span> PROJECTS">TOPLAM <span id="project-count">10</span> PROJE</div>
     </div>
 
     <div class="filter-bar fade-up">
       <button class="filter-btn active" data-filter="all" data-tr="Tümü" data-en="All">Tümü</button>
-      <button class="filter-btn" data-filter="ai-video" data-tr="AI Video" data-en="AI Video">AI Video</button>
-      <button class="filter-btn" data-filter="motion" data-tr="Motion Design" data-en="Motion Design">Motion Design</button>
+      <button class="filter-btn" data-filter="ai-video" lang="en" data-tr="AI Video" data-en="AI Video">AI Video</button>
+      <button class="filter-btn" data-filter="motion" lang="en" data-tr="Motion Design" data-en="Motion Design">Motion Design</button>
       <button class="filter-btn" data-filter="masal" data-tr="Masal" data-en="Fairy Tale">Masal</button>
+      <button class="filter-btn" data-filter="cekim" data-tr="Çekim" data-en="Shooting">Çekim</button>
       <button class="filter-btn" data-filter="belgesel" data-tr="Belgesel" data-en="Documentary">Belgesel</button>
-      <button class="filter-btn" data-filter="video-editing" data-tr="Video Editing" data-en="Video Editing">Video Editing</button>
+      <button class="filter-btn" data-filter="video-editing" lang="en" data-tr="Video Editing" data-en="Video Editing">Video Editing</button>
       <button class="filter-btn" data-filter="reklam" data-tr="Reklam" data-en="Commercial">Reklam</button>
     </div>
 
@@ -3082,7 +2812,7 @@
         <div class="project-info">
           <div class="featured-badge" data-tr="Öne Çıkan Proje" data-en="Featured Project">Öne Çıkan Proje</div>
           <h3 data-tr="Karlar Kraliçesi | Türkçe Gerçekçi Tarzda Masal" data-en="The Snow Queen | Realistic Turkish Fairy Tale">Karlar Kraliçesi | Türkçe Gerçekçi Tarzda Masal</h3>
-          <p data-tr="AI Artist & Video Editor olarak bu projede gelen senaryoyu videoya çevirdim. Karakter ve görsel üretimi, sahne tasarımı, AI ile video üretimi ve kurgu/post-prodüksiyon süreçlerinin tamamını ben yaptım." data-en="As an AI Artist & Video Editor, I turned the given script into a video. I handled all character and visual generation, scene design, AI video production, and editing/post-production.">AI Artist & Video Editor olarak bu projede gelen senaryoyu videoya çevirdim. Karakter ve görsel üretimi, sahne tasarımı, AI ile video üretimi ve kurgu/post-prodüksiyon süreçlerinin tamamını ben yaptım.</p>
+          <p data-tr="Karlar Kraliçesi'nin buz sarayından kar fırtınalarına uzanan soğuk ve büyülü dünyasını gerçekçi bir sinema diliyle kurdum. Senaryodan finale karakter tasarımı, görsel ve sahne üretimi, AI video ve kurgu/post-prodüksiyonun tamamını tek başıma üstlendim." data-en="I built the Snow Queen's cold, magical world — from her ice palace to the blizzards — in a realistic cinematic language. From script to final cut, I handled character design, visual and scene generation, AI video production and editing/post-production on my own.">Karlar Kraliçesi'nin buz sarayından kar fırtınalarına uzanan soğuk ve büyülü dünyasını gerçekçi bir sinema diliyle kurdum. Senaryodan finale karakter tasarımı, görsel ve sahne üretimi, AI video ve kurgu/post-prodüksiyonun tamamını tek başıma üstlendim.</p>
           <div class="project-tags">
             <span class="tag">AI Video</span>
             <span class="tag" data-tr="Masal" data-en="Fairy Tale">Masal</span>
@@ -3093,6 +2823,144 @@
 
     <!-- ═══ PROJECTS GRID ═══ -->
     <div class="projects-grid" id="projects-grid">
+
+      <!-- TEMSA -->
+      <div class="project-card" data-cats="reklam ai-video" data-yt="XYqCP8gSjiE">
+        <div class="project-thumb-video">
+          <img src="https://img.youtube.com/vi/XYqCP8gSjiE/maxresdefault.jpg"
+               onerror="this.src='https://img.youtube.com/vi/XYqCP8gSjiE/hqdefault.jpg'"
+               alt="TEMSA FIBA 2027 Sponsorluk Filmi">
+          <div class="hover-preview" id="preview-XYqCP8gSjiE"></div>
+          <div class="yt-play-overlay">
+            <div class="yt-play-btn">
+              <svg viewBox="0 0 68 48" width="40" height="28"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 data-tr="TEMSA | Dev Olmak Sahaya Varmadan Başlar" data-en="TEMSA | Becoming a Giant Starts Before the Court">TEMSA | Dev Olmak Sahaya Varmadan Başlar</h3>
+          <p data-tr="TEMSA'nın A Milli Erkek Basketbol Takımı'nın FIBA 2027 Dünya Kupası yolculuğuna sponsorluğu için hazırlanan filmde AI artist olarak yer aldım. Gerçek çekimler üzerinde Seedance ile yapay zekâ destekli mekân dönüşümü yaptım; sahneleri gerçekçiliği bozmadan yeni ortamlara taşıdım ve ek video sahneleri ürettim." data-en="AI artist on TEMSA's sponsorship film for the Türkiye Men's National Basketball Team on its road to the FIBA 2027 World Cup. Using Seedance, I transformed the environments of live-action footage with AI, moving scenes into new settings without breaking realism, and generated additional video shots.">TEMSA'nın A Milli Erkek Basketbol Takımı'nın FIBA 2027 Dünya Kupası yolculuğuna sponsorluğu için hazırlanan filmde AI artist olarak yer aldım. Gerçek çekimler üzerinde Seedance ile yapay zekâ destekli mekân dönüşümü yaptım; sahneleri gerçekçiliği bozmadan yeni ortamlara taşıdım ve ek video sahneleri ürettim.</p>
+          <div class="project-tags">
+            <span class="tag" data-tr="Reklam" data-en="Commercial">Reklam</span>
+            <span class="tag">AI Video</span>
+            <span class="tag">VFX</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Eksim Holding -->
+      <div class="project-card" data-cats="reklam ai-video" data-yt="B4BXv_GfV6g">
+        <div class="project-thumb-video">
+          <img src="https://img.youtube.com/vi/B4BXv_GfV6g/maxresdefault.jpg"
+               onerror="this.src='https://img.youtube.com/vi/B4BXv_GfV6g/hqdefault.jpg'"
+               alt="Eksim 40 Yaşında">
+          <div class="hover-preview" id="preview-B4BXv_GfV6g"></div>
+          <div class="yt-play-overlay">
+            <div class="yt-play-btn">
+              <svg viewBox="0 0 68 48" width="40" height="28"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 data-tr="Eksim Holding | Eksim 40 Yaşında" data-en="Eksim Holding | Eksim Turns 40">Eksim Holding | Eksim 40 Yaşında</h3>
+          <p data-tr="Eksim Holding'in 40. yılı için hazırlanan, doğanın gücünü Türkiye'nin dört bir yanına ulaşan enerjiye dönüştüren hikâyeyi anlatan filmde Adisebaba Animasyon bünyesinde AI artist olarak görsel üretim, video üretimi ve kurgu süreçlerini yürüttüm. Kareleri Nano Banana ile, hareketli sahneleri Kling ve Seedance ile ürettim; kurguyu ve son dokunuşları Premiere Pro ve After Effects'te tamamladım." data-en="For Eksim Holding's 40th anniversary film, a story of turning the power of nature into energy that reaches every corner of Türkiye, I worked as AI artist at Adisebaba Animation on image generation, video generation and editing. I created the frames with Nano Banana, brought scenes to life with Kling and Seedance, and finished the edit and final touches in Premiere Pro and After Effects.">Eksim Holding'in 40. yılı için hazırlanan, doğanın gücünü Türkiye'nin dört bir yanına ulaşan enerjiye dönüştüren hikâyeyi anlatan filmde Adisebaba Animasyon bünyesinde AI artist olarak görsel üretim, video üretimi ve kurgu süreçlerini yürüttüm. Kareleri Nano Banana ile, hareketli sahneleri Kling ve Seedance ile ürettim; kurguyu ve son dokunuşları Premiere Pro ve After Effects'te tamamladım.</p>
+          <div class="project-tags">
+            <span class="tag" data-tr="Reklam" data-en="Commercial">Reklam</span>
+            <span class="tag">AI Video</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pluxee -->
+      <div class="project-card" data-cats="reklam ai-video" data-yt="O9lXsKUQvNA">
+        <div class="project-thumb-video">
+          <img src="https://img.youtube.com/vi/O9lXsKUQvNA/maxresdefault.jpg"
+               onerror="this.src='https://img.youtube.com/vi/O9lXsKUQvNA/hqdefault.jpg'"
+               alt="Pluxee Reklam Filmi">
+          <div class="hover-preview" id="preview-O9lXsKUQvNA"></div>
+          <div class="yt-play-overlay">
+            <div class="yt-play-btn">
+              <svg viewBox="0 0 68 48" width="40" height="28"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 data-tr="Pluxee | Pardon, Pluxee Geçiyor mu?" data-en="Pluxee | Excuse Me, Do You Take Pluxee?">Pluxee | Pardon, Pluxee Geçiyor mu?</h3>
+          <p data-tr="Pluxee'nin dürümcüden metrobüse, hayatın her anında geçtiğini anlatan müzikli reklam filminde Adisebaba Animasyon bünyesinde AI artist olarak görsel üretimi, video üretimini ve kurguyu üstlendim. Mekânları ve karakterleri Nano Banana ile tasarlayıp Seedance ile hareketlendirdim; müziğin ritmine oturan kurguyu Premiere Pro ve After Effects'te tamamladım." data-en="A musical commercial showing Pluxee is accepted everywhere in daily life, from the wrap shop to the metrobus. As AI artist at Adisebaba Animation, I handled image generation, video generation and the edit: I designed the locations and characters with Nano Banana, animated them with Seedance, and cut to the rhythm of the music in Premiere Pro and After Effects.">Pluxee'nin dürümcüden metrobüse, hayatın her anında geçtiğini anlatan müzikli reklam filminde Adisebaba Animasyon bünyesinde AI artist olarak görsel üretimi, video üretimini ve kurguyu üstlendim. Mekânları ve karakterleri Nano Banana ile tasarlayıp Seedance ile hareketlendirdim; müziğin ritmine oturan kurguyu Premiere Pro ve After Effects'te tamamladım.</p>
+          <div class="project-tags">
+            <span class="tag" data-tr="Reklam" data-en="Commercial">Reklam</span>
+            <span class="tag">AI Video</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mitsubishi Electric -->
+      <div class="project-card" data-cats="reklam ai-video" data-yt="zv1iUDPfI0E">
+        <div class="project-thumb-video">
+          <img src="https://img.youtube.com/vi/zv1iUDPfI0E/maxresdefault.jpg"
+               onerror="this.src='https://img.youtube.com/vi/zv1iUDPfI0E/hqdefault.jpg'"
+               alt="Mitsubishi Electric Reklam Filmi">
+          <div class="hover-preview" id="preview-zv1iUDPfI0E"></div>
+          <div class="yt-play-overlay">
+            <div class="yt-play-btn">
+              <svg viewBox="0 0 68 48" width="40" height="28"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 data-tr="<span lang=&quot;en&quot;>Mitsubishi Electric</span> | Hayat Klima Kalitesinde" data-en="Mitsubishi Electric | Life in Air Conditioning Quality"><span lang="en">Mitsubishi Electric</span> | Hayat Klima Kalitesinde</h3>
+          <p data-tr="Mitsubishi Electric Klima için hazırlanan reklam filminde Adisebaba Animasyon bünyesinde AI artist olarak VFX, görsel üretim, video üretimi ve kurgu süreçlerini yürüttüm. Ev ve aile sahnelerini Nano Banana ve Seedance ile ürettim; efektleri ve son dokunuşları After Effects'te, kurguyu Premiere Pro'da tamamladım." data-en="On this commercial for Mitsubishi Electric air conditioners, I worked as AI artist at Adisebaba Animation on VFX, image generation, video generation and editing. I generated the home and family scenes with Nano Banana and Seedance, created the effects and final touches in After Effects, and edited in Premiere Pro.">Mitsubishi Electric Klima için hazırlanan reklam filminde Adisebaba Animasyon bünyesinde AI artist olarak VFX, görsel üretim, video üretimi ve kurgu süreçlerini yürüttüm. Ev ve aile sahnelerini Nano Banana ve Seedance ile ürettim; efektleri ve son dokunuşları After Effects'te, kurguyu Premiere Pro'da tamamladım.</p>
+          <div class="project-tags">
+            <span class="tag" data-tr="Reklam" data-en="Commercial">Reklam</span>
+            <span class="tag">AI Video</span>
+            <span class="tag">VFX</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tohum Otizm Vakfı Kamu Spotu -->
+      <div class="project-card" data-cats="reklam ai-video" data-yt="ErL_sswXiFo">
+        <div class="project-thumb-video">
+          <img src="https://img.youtube.com/vi/ErL_sswXiFo/maxresdefault.jpg"
+               onerror="this.src='https://img.youtube.com/vi/ErL_sswXiFo/hqdefault.jpg'"
+               alt="Tohum Otizm Vakfı Kamu Spotu">
+          <div class="hover-preview" id="preview-ErL_sswXiFo"></div>
+          <div class="yt-play-overlay">
+            <div class="yt-play-btn">
+              <svg viewBox="0 0 68 48" width="40" height="28"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 data-tr="Tohum Otizm Vakfı | Şimdi Yanımda Durma Zamanı" data-en="Tohum Autism Foundation | Time to Stand by Me">Tohum Otizm Vakfı | Şimdi Yanımda Durma Zamanı</h3>
+          <p data-tr="Tohum Otizm Vakfı'nın farkındalık kamu spotunda Adisebaba Animasyon bünyesinde AI artist olarak ses dışındaki tüm üretimi üstlendim. Görselleri Nano Banana ile, videoları Seedance ile ürettim; kurgu ve post-prodüksiyonu Premiere Pro ve After Effects'te tamamladım." data-en="For the Tohum Autism Foundation's awareness PSA, I handled all production except sound as AI artist at Adisebaba Animation. I generated the visuals with Nano Banana and the video with Seedance, and completed editing and post-production in Premiere Pro and After Effects.">Tohum Otizm Vakfı'nın farkındalık kamu spotunda Adisebaba Animasyon bünyesinde AI artist olarak ses dışındaki tüm üretimi üstlendim. Görselleri Nano Banana ile, videoları Seedance ile ürettim; kurgu ve post-prodüksiyonu Premiere Pro ve After Effects'te tamamladım.</p>
+          <div class="project-tags">
+            <span class="tag" data-tr="Kamu Spotu" data-en="PSA">Kamu Spotu</span>
+            <span class="tag">AI Video</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alper Kul ile Naptın O İşleri (bölüm koleksiyonu) -->
+      <div class="project-card" data-cats="cekim video-editing" data-open-modal="alperkul-modal">
+        <div class="project-thumb-video">
+          <img src="https://img.youtube.com/vi/j9nAds9CIcI/maxresdefault.jpg"
+               onerror="this.src='https://img.youtube.com/vi/j9nAds9CIcI/hqdefault.jpg'"
+               alt="Alper Kul ile Naptın O İşleri">
+          <div class="yt-play-overlay" style="background:rgba(0,0,0,0.35);">
+            <span class="collection-badge" data-tr="7 BÖLÜM · İZLE" data-en="7 EPISODES · WATCH">7 BÖLÜM · İZLE</span>
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 data-tr="Alper Kul ile Naptın O İşleri | YouTube Programı" data-en="Naptın O İşleri with Alper Kul | YouTube Show">Alper Kul ile Naptın O İşleri | YouTube Programı</h3>
+          <p data-tr="Alper Kul'un YouTube kanalındaki Naptın O İşleri programının son 7 konuklu bölümünün çekimini ve kurgusunu yaptım. Toygan Avanoğlu, Aslı İnandık, Özgün Aydın, Aziz Aslan, Doğa Rutkay, Onur Atilla ve Uğur Bilgin'in konuk olduğu bölümler toplamda 1,8 milyonu aşkın izlenmeye ulaştı." data-en="I shot and edited the last 7 guest episodes of Naptın O İşleri on Alper Kul's YouTube channel. The episodes, featuring Toygan Avanoğlu, Aslı İnandık, Özgün Aydın, Aziz Aslan, Doğa Rutkay, Onur Atilla and Uğur Bilgin, have passed 1.8 million views in total.">Alper Kul'un YouTube kanalındaki Naptın O İşleri programının son 7 konuklu bölümünün çekimini ve kurgusunu yaptım. Toygan Avanoğlu, Aslı İnandık, Özgün Aydın, Aziz Aslan, Doğa Rutkay, Onur Atilla ve Uğur Bilgin'in konuk olduğu bölümler toplamda 1,8 milyonu aşkın izlenmeye ulaştı.</p>
+          <div class="project-tags">
+            <span class="tag" data-tr="Çekim" data-en="Shooting">Çekim</span>
+            <span class="tag" data-tr="Kurgu" data-en="Editing">Kurgu</span>
+            <span class="tag">YouTube</span>
+          </div>
+        </div>
+      </div>
 
       <!-- PROJE 2: Pamuk Prenses -->
       <div class="project-card" data-cats="ai-video masal" data-yt="r74W2Y5ghVA">
@@ -3109,7 +2977,7 @@
         </div>
         <div class="project-info">
           <h3 data-tr="Pamuk Prenses ve Yedi Cüceler | Türkçe Gerçekçi Tarzda Masal" data-en="Snow White and the Seven Dwarfs | Realistic Turkish Fairy Tale">Pamuk Prenses ve Yedi Cüceler | Türkçe Gerçekçi Tarzda Masal</h3>
-          <p data-tr="AI Artist & Video Editor olarak bu projede gelen senaryoyu videoya çevirdim. Karakter ve görsel üretimi, sahne tasarımı, AI ile video üretimi ve kurgu/post-prodüksiyon süreçlerinin tamamını ben yaptım." data-en="As an AI Artist & Video Editor, I turned the given script into a video. I handled all character and visual generation, scene design, AI video production, and editing/post-production.">AI Artist & Video Editor olarak bu projede gelen senaryoyu videoya çevirdim. Karakter ve görsel üretimi, sahne tasarımı, AI ile video üretimi ve kurgu/post-prodüksiyon süreçlerinin tamamını ben yaptım.</p>
+          <p data-tr="Pamuk Prenses'i ve yedi cüceyi her biri ayrı kişiliğe sahip, sahneden sahneye tutarlı kalan gerçekçi karakterler olarak tasarladım. Orman, kulübe ve saray sahneleriyle senaryoyu baştan sona AI ile görüntüye dönüştürüp kurgu ve post-prodüksiyonunu tamamladım." data-en="I designed Snow White and the seven dwarfs as realistic characters, each with a distinct personality and consistent from shot to shot. I brought the whole script to life with AI — forest, cottage and palace scenes — and completed the edit and post-production.">Pamuk Prenses'i ve yedi cüceyi her biri ayrı kişiliğe sahip, sahneden sahneye tutarlı kalan gerçekçi karakterler olarak tasarladım. Orman, kulübe ve saray sahneleriyle senaryoyu baştan sona AI ile görüntüye dönüştürüp kurgu ve post-prodüksiyonunu tamamladım.</p>
           <div class="project-tags">
             <span class="tag">AI Video</span>
             <span class="tag" data-tr="Masal" data-en="Fairy Tale">Masal</span>
@@ -3155,7 +3023,7 @@
         </div>
         <div class="project-info">
           <h3 data-tr="Pinokyo: Bir Kuklanın Yolculuğu" data-en="Pinocchio: A Puppet's Journey">Pinokyo: Bir Kuklanın Yolculuğu</h3>
-          <p data-tr="AI Artist & Video Editor olarak bu projede gelen senaryoyu videoya çevirdim. Karakter ve görsel üretimi, sahne tasarımı, AI ile video üretimi ve kurgu/post-prodüksiyon süreçlerinin tamamını ben yaptım." data-en="As an AI Artist & Video Editor, I turned the given script into a video. I handled all character and visual generation, scene design, AI video production, and editing/post-production.">AI Artist & Video Editor olarak bu projede gelen senaryoyu videoya çevirdim. Karakter ve görsel üretimi, sahne tasarımı, AI ile video üretimi ve kurgu/post-prodüksiyon süreçlerinin tamamını ben yaptım.</p>
+          <p data-tr="Ahşap bir kuklanın gerçek bir çocuk olma yolculuğunu anlattım. Pinokyo'nun ahşap dokusunu ve ifadelerini film boyunca tutarlı tutmaya odaklanarak karakter tasarımı, sahne üretimi, AI video ve kurgu süreçlerinin tamamını yürüttüm." data-en="I told the story of a wooden puppet's journey to becoming a real boy. Focusing on keeping Pinocchio's wood texture and expressions consistent throughout the film, I ran the full process: character design, scene generation, AI video and editing.">Ahşap bir kuklanın gerçek bir çocuk olma yolculuğunu anlattım. Pinokyo'nun ahşap dokusunu ve ifadelerini film boyunca tutarlı tutmaya odaklanarak karakter tasarımı, sahne üretimi, AI video ve kurgu süreçlerinin tamamını yürüttüm.</p>
           <div class="project-tags">
             <span class="tag">AI Video</span>
             <span class="tag" data-tr="Masal" data-en="Fairy Tale">Masal</span>
@@ -3222,7 +3090,7 @@
           <h3 data-tr="Bi Dakka Anlat | YouTube Kanalı" data-en="Bi Dakka Anlat | YouTube Channel">Bi Dakka Anlat | YouTube Kanalı</h3>
           <p data-tr="Bu kanalda yayınlanan içeriklerin tamamının video üretim ve kurgu süreçlerini yürüttüm — görsel/video oluşturma, sahneleme, montaj ve final çıktılar." data-en="I managed the entire video production and editing pipeline for all content published on this channel — visual/video creation, staging, editing, and final outputs.">Bu kanalda yayınlanan içeriklerin tamamının video üretim ve kurgu süreçlerini yürüttüm — görsel/video oluşturma, sahneleme, montaj ve final çıktılar.</p>
           <div class="project-tags">
-            <span class="tag" data-tr="Video Editing" data-en="Video Editing">Video Editing</span>
+            <span class="tag" lang="en" data-tr="Video Editing" data-en="Video Editing">Video Editing</span>
             <span class="tag">AI Video</span>
           </div>
         </div>
@@ -3231,11 +3099,9 @@
       <!-- PROJE 6: Mamaplus (tıklayınca galeri modal açılır) -->
       <div class="project-card" data-cats="ai-video" id="mamaplus-trigger">
         <div class="project-thumb-video">
-          <div style="width:100%;height:100%;position:absolute;top:0;left:0;background:linear-gradient(135deg,#0a0a1a 0%,#1a0a00 50%,#0d0d0d 100%);"></div>
-          <div class="yt-play-overlay" style="background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
-            <span style="font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:4px;color:rgba(255,107,53,0.85);">MAMAPLUS</span>
-            <span style="font-family:'Courier New',monospace;font-size:9px;letter-spacing:2px;color:rgba(255,255,255,0.3);text-transform:uppercase;"data-tr="Video Koleksiyonu" data-en="Video Collection">Video Koleksiyonu</span>
-            <div style="font-family:'Courier New',monospace;font-size:10px;letter-spacing:2px;color:rgba(255,107,53,0.7);border:1px solid rgba(255,107,53,0.35);padding:6px 16px;border-radius:2px;backdrop-filter:blur(4px);background:rgba(0,0,0,0.3);margin-top:4px;" data-tr="KOLEKSİYONU GÖR →" data-en="VIEW COLLECTION →">KOLEKSİYONU GÖR →</div>
+          <div class="thumb-mosaic"><div class="thumb-tile"><img src="https://img.youtube.com/vi/BQPG54yAjz0/maxresdefault.jpg" alt="Mamaplus AI Video"></div><div class="thumb-tile"><img src="https://img.youtube.com/vi/RxrYojQcN5Y/maxresdefault.jpg" alt="Mamaplus AI Video"></div><div class="thumb-tile"><img src="https://img.youtube.com/vi/cwMSekWYSDg/maxresdefault.jpg" alt="Mamaplus AI Video"></div></div>
+          <div class="yt-play-overlay" style="background:rgba(0,0,0,0.35);">
+            <span class="collection-badge" data-tr="6 VİDEO · İZLE" data-en="6 VIDEOS · WATCH">6 VİDEO · İZLE</span>
           </div>
         </div>
         <div class="project-info">
@@ -3245,36 +3111,12 @@
         </div>
       </div>
 
-      <!-- PROJE 7: Çekim İşleri (koleksiyon) -->
-      <div class="project-card" data-cats="video-editing" id="cekim-trigger">
-        <div class="project-thumb-video">
-          <div style="width:100%;height:100%;position:absolute;top:0;left:0;background:linear-gradient(135deg,#0d0d1a 0%,#0a1a0a 50%,#0d0d0d 100%);"></div>
-          <div class="yt-play-overlay" style="background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
-            <span style="font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:4px;color:rgba(255,107,53,0.85);" data-tr="ÇEKİM İŞLERİ" data-en="SHOOTING WORK">ÇEKİM İŞLERİ</span>
-            <span style="font-family:'Courier New',monospace;font-size:9px;letter-spacing:2px;color:rgba(255,255,255,0.3);text-transform:uppercase;" data-tr="Video Koleksiyonu" data-en="Video Collection">Video Koleksiyonu</span>
-            <div style="font-family:'Courier New',monospace;font-size:10px;letter-spacing:2px;color:rgba(255,107,53,0.7);border:1px solid rgba(255,107,53,0.35);padding:6px 16px;border-radius:2px;backdrop-filter:blur(4px);background:rgba(0,0,0,0.3);margin-top:4px;" data-tr="KOLEKSİYONU GÖR →" data-en="VIEW COLLECTION →">KOLEKSİYONU GÖR →</div>
-          </div>
-        </div>
-        <div class="project-info">
-          <h3 data-tr="Çekim İşleri | Video Prodüksiyon" data-en="Shooting Work | Video Production">Çekim İşleri | Video Prodüksiyon</h3>
-          <p data-tr="Çekim ve kurgu süreçlerini yürüttüğüm video prodüksiyon çalışmaları." data-en="Video production work where I handled shooting and editing.">Çekim ve kurgu süreçlerini yürüttüğüm video prodüksiyon çalışmaları.</p>
-          <div class="project-tags"><span class="tag" data-tr="Video Editing" data-en="Video Editing">Video Editing</span></div>
-        </div>
-      </div>
-
     </div>
 
   </div>
-  <div class="next-level-wrap">
-    <div class="section-cta-msg" data-tr="Projelerimi gördün! Son olarak kariyer yolculuğumu keşfet →" data-en="You've seen my projects! Finally, explore my career journey →">Projelerimi gördün! Son olarak kariyer yolculuğumu keşfet →</div>
-    <button class="next-level-btn" data-next="timeline">
-      <span data-tr="BÖLÜM 04 — KARİYER" data-en="CAREER JOURNEY — STAGE 04">BÖLÜM 04 — KARİYER</span>
-      <span class="next-level-icon">→</span>
-    </button>
-  </div>
 </section>
 
-<section id="timeline" class="section-locked">
+<section id="timeline">
   <div class="timeline-wrapper">
     <div class="fade-up">
       <div class="section-label" data-tr="04 — Eğitim & Deneyim" data-en="04 — Education & Experience">04 — Eğitim & Deneyim</div>
@@ -3289,12 +3131,12 @@
 
           <!-- Adisebaba Animasyon -->
           <div class="timeline-item">
-            <div class="timeline-year" data-tr="Eyl 2025 — Devam Ediyor" data-en="Sep 2025 — Present">Eyl 2025 — Devam Ediyor</div>
+            <div class="timeline-year" data-tr="Kas 2023 — Devam Ediyor" data-en="Nov 2023 — Present">Kas 2023 — Devam Ediyor</div>
             <div class="timeline-role">Adisebaba Animasyon</div>
             <div class="timeline-sub-items">
               <div class="timeline-sub">
                 <div class="timeline-role-sub">AI Artist & Video Editor</div>
-                <div class="timeline-desc"data-tr="Yapay zeka araçlarıyla video üretimi ve editörlük. Midjourney, Krea, Stylar, Runway, Minimax aktif kullanımda." data-en="Video production and editing with AI tools. Actively using Midjourney, Krea, Stylar, Runway, Minimax.">Yapay zeka araçlarıyla video üretimi ve editörlük. Midjourney, Krea, Stylar, Runway, Minimax aktif kullanımda.</div>
+                <div class="timeline-desc"data-tr="Yapay zekâ araçlarıyla video üretimi ve editörlük. Higgsfield, Kling, Veo, Seedance, Nano Banana, Midjourney ve Claude Code aktif kullanımda." data-en="Video production and editing with AI tools. Actively using Higgsfield, Kling, Veo, Seedance, Nano Banana, Midjourney and Claude Code.">Yapay zekâ araçlarıyla video üretimi ve editörlük. Higgsfield, Kling, Veo, Seedance, Nano Banana, Midjourney ve Claude Code aktif kullanımda.</div>
               </div>
               <div class="timeline-sub">
                 <div class="timeline-role-sub" data-tr="Video Editörü" data-en="Video Editor">Video Editörü</div>
@@ -3354,7 +3196,7 @@
         <div class="timeline" id="edu-timeline"><div class="timeline-light"></div>
 
           <div class="timeline-item">
-            <div class="timeline-year">2020 — 2022</div>
+            <div class="timeline-year" data-tr="2020 — Donduruldu" data-en="2020 — On hold">2020 — Donduruldu</div>
             <div class="timeline-role">Maltepe Üniversitesi</div>
             <div class="timeline-sub-items">
               <div class="timeline-sub">
@@ -3414,16 +3256,8 @@
     </div>
   </div>
 
-        <div class="next-level-wrap">
-    <div class="section-cta-msg" data-tr="Benim neler yapabileceğimi biliyorsun. İletişime geçmek için:" data-en="You know what I can do. To get in touch:">Benim neler yapabileceğimi biliyorsun. İletişime geçmek için:</div>
-    <button class="next-level-btn" id="finish-game-btn">
-      <span data-tr="OYUNU TAMAMLA" data-en="COMPLETE THE GAME">OYUNU TAMAMLA</span>
-      <span class="next-level-icon">★</span>
-    </button>
-  </div>
 </section>
 
-<!-- FOOTER — GAME OVER -->
 <!-- Mamaplus Gallery Modal -->
 <div class="mamaplus-modal" id="mamaplus-modal" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:9999;background:rgba(10,10,10,0.98);backdrop-filter:blur(40px);-webkit-backdrop-filter:blur(40px);overflow-y:auto;">
   <div class="mamaplus-modal-inner">
@@ -3473,31 +3307,52 @@
 </div>
 
 <!-- Çekim İşleri Gallery Modal -->
-<div class="mamaplus-modal" id="cekim-modal" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:9999;background:rgba(10,10,10,0.98);backdrop-filter:blur(40px);-webkit-backdrop-filter:blur(40px);overflow-y:auto;">
+
+<div class="mamaplus-modal" id="alperkul-modal" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;z-index:9999;background:rgba(10,10,10,0.98);backdrop-filter:blur(40px);-webkit-backdrop-filter:blur(40px);overflow-y:auto;">
   <div class="mamaplus-modal-inner">
     <div class="mamaplus-modal-panel">
     <div class="mamaplus-modal-header">
       <div>
-        <div class="mamaplus-modal-title" data-tr="Çekim <span>İşleri</span>" data-en="Shooting <span>Work</span>">Çekim <span>İşleri</span></div>
-        <div class="mamaplus-modal-desc" data-tr="Çekim ve kurgu süreçlerini yürüttüğüm video prodüksiyon çalışmaları." data-en="Video production work where I handled shooting and editing.">Çekim ve kurgu süreçlerini yürüttüğüm video prodüksiyon çalışmaları.</div>
+        <div class="mamaplus-modal-title" data-tr="Naptın O <span>İşleri</span>" data-en="Naptın O <span>İşleri</span>">Naptın O <span>İşleri</span></div>
+        <div class="mamaplus-modal-desc" data-tr="Alper Kul'un YouTube programı · Çekim ve kurgusunu yaptığım son 7 konuklu bölüm." data-en="Alper Kul's YouTube show · The last 7 guest episodes I shot and edited.">Alper Kul'un YouTube programı · Çekim ve kurgusunu yaptığım son 7 konuklu bölüm.</div>
       </div>
-      <button class="mamaplus-close" id="cekim-close-btn">✕ <span data-tr="KAPAT" data-en="CLOSE">KAPAT</span></button>
+      <button class="mamaplus-close" data-close-modal="alperkul-modal">✕ <span data-tr="KAPAT" data-en="CLOSE">KAPAT</span></button>
     </div>
-    <div class="mamaplus-grid" id="cekim-grid">
+    <div class="mamaplus-grid">
 
-      <div class="mamaplus-video-card" data-cekim-yt="97aI97Uzu9I">
-        <div class="thumb"><img src="https://img.youtube.com/vi/97aI97Uzu9I/hqdefault.jpg" alt="Çekim 1"><div class="play-icon"><svg viewBox="0 0 68 48" width="48" height="34"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div></div>
-        <div class="card-info"><h4>Çekim #1</h4></div>
+      <div class="mamaplus-video-card" data-col-yt="j9nAds9CIcI">
+        <div class="thumb"><img src="https://img.youtube.com/vi/j9nAds9CIcI/hqdefault.jpg" alt="Toygan Avanoğlu" loading="lazy"><div class="play-icon"><svg viewBox="0 0 68 48" width="48" height="34"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div></div>
+        <div class="card-info"><h4>Toygan Avanoğlu</h4><p>İlk Görüşte Aşk!</p></div>
       </div>
 
-      <div class="mamaplus-video-card" data-cekim-yt="3LJ6JJXRgks">
-        <div class="thumb"><img src="https://img.youtube.com/vi/3LJ6JJXRgks/hqdefault.jpg" alt="Çekim 2"><div class="play-icon"><svg viewBox="0 0 68 48" width="48" height="34"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div></div>
-        <div class="card-info"><h4>Çekim #2</h4></div>
+      <div class="mamaplus-video-card" data-col-yt="98dwXFsnwnA">
+        <div class="thumb"><img src="https://img.youtube.com/vi/98dwXFsnwnA/hqdefault.jpg" alt="Aslı İnandık" loading="lazy"><div class="play-icon"><svg viewBox="0 0 68 48" width="48" height="34"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div></div>
+        <div class="card-info"><h4>Aslı İnandık</h4><p>Bilgi Kirliliği Var!</p></div>
       </div>
 
-      <div class="mamaplus-video-card" data-cekim-yt="pNV6H66wb8A">
-        <div class="thumb"><img src="https://img.youtube.com/vi/pNV6H66wb8A/hqdefault.jpg" alt="Çekim 3"><div class="play-icon"><svg viewBox="0 0 68 48" width="48" height="34"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div></div>
-        <div class="card-info"><h4>Çekim #3</h4></div>
+      <div class="mamaplus-video-card" data-col-yt="8FxoK4L9Uj8">
+        <div class="thumb"><img src="https://img.youtube.com/vi/8FxoK4L9Uj8/hqdefault.jpg" alt="Özgün Aydın" loading="lazy"><div class="play-icon"><svg viewBox="0 0 68 48" width="48" height="34"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div></div>
+        <div class="card-info"><h4>Özgün Aydın</h4><p>Hem Kavuklusun Hem Pişekar!</p></div>
+      </div>
+
+      <div class="mamaplus-video-card" data-col-yt="JVo95sLZAB8">
+        <div class="thumb"><img src="https://img.youtube.com/vi/JVo95sLZAB8/hqdefault.jpg" alt="Aziz Aslan" loading="lazy"><div class="play-icon"><svg viewBox="0 0 68 48" width="48" height="34"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div></div>
+        <div class="card-info"><h4>Aziz Aslan</h4><p>O Padişahı Yakalayın!</p></div>
+      </div>
+
+      <div class="mamaplus-video-card" data-col-yt="ih-S9h_ofb0">
+        <div class="thumb"><img src="https://img.youtube.com/vi/ih-S9h_ofb0/hqdefault.jpg" alt="Doğa Rutkay" loading="lazy"><div class="play-icon"><svg viewBox="0 0 68 48" width="48" height="34"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div></div>
+        <div class="card-info"><h4>Doğa Rutkay</h4><p>Nasıl Gözüktüğünün Ne Önemi Var Ki?</p></div>
+      </div>
+
+      <div class="mamaplus-video-card" data-col-yt="IIR9qHoFpiQ">
+        <div class="thumb"><img src="https://img.youtube.com/vi/IIR9qHoFpiQ/hqdefault.jpg" alt="Onur Atilla" loading="lazy"><div class="play-icon"><svg viewBox="0 0 68 48" width="48" height="34"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div></div>
+        <div class="card-info"><h4>Onur Atilla</h4><p>Her Şeyi Konuşabiliriz, Evet!</p></div>
+      </div>
+
+      <div class="mamaplus-video-card" data-col-yt="3HOrFds0ZV0">
+        <div class="thumb"><img src="https://img.youtube.com/vi/3HOrFds0ZV0/hqdefault.jpg" alt="Uğur Bilgin" loading="lazy"><div class="play-icon"><svg viewBox="0 0 68 48" width="48" height="34"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#fff"/></svg></div></div>
+        <div class="card-info"><h4>Uğur Bilgin</h4><p>Ciddi Konuşmak da İstiyorum!</p></div>
       </div>
 
     </div>
@@ -3520,69 +3375,33 @@
 
 
 
-<footer>
+<!-- CONTACT DOCK -->
+<div class="contact-dock" id="contact-dock">
+  <span class="dock-status" data-tr="Müsait" data-en="Available">Müsait</span>
+  <a class="dock-link" href="mailto:aykuttuzemen@gmail.com" aria-label="aykuttuzemen@gmail.com">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+  </a>
+  <a class="dock-link" href="tel:+905350761406" aria-label="+90 535 076 14 06">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.91-1.04a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z"/></svg>
+  </a>
+  <a class="dock-link" href="https://www.linkedin.com/in/alpagut-aykut-t%C3%BCzemen-107927b5/" target="_blank" rel="noopener" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" fill="#ff6b35"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+  </a>
+</div>
+
+<footer id="contact">
   <div class="footer-inner">
     <div class="game-over-screen">
       <div class="go-scanlines"></div>
       <div class="go-content">
-        <div class="go-title" id="go-title" data-tr="OYUN BİTTİ" data-en="GAME OVER">OYUN BİTTİ</div>
-        <div class="go-sub" id="go-sub" data-tr="Portfolyoyu tamamladınız." data-en="You completed the portfolio.">Portfolyoyu tamamladınız.</div>
-        <div class="go-score">
-          <div class="go-score-item">
-            <span class="go-score-label" data-tr="SÜRE" data-en="TIME">SÜRE</span>
-            <span class="go-score-val" id="footer-time">00:00</span>
-          </div>
-          <div class="go-score-item">
-            <span class="go-score-label">LEVEL</span>
-            <span class="go-score-val go-rank" id="go-final-lvl">—</span>
-          </div>
-          <div class="go-score-item">
-            <span class="go-score-label">XP</span>
-            <span class="go-score-val" id="go-final-xp">—</span>
-          </div>
-          <div class="go-score-item">
-            <span class="go-score-label">RANK</span>
-            <span class="go-score-val go-rank" id="player-rank">—</span>
-          </div>
-        </div>
-
-        <!-- Stage progress -->
-        <div class="go-stages" id="go-stages">
-          <a class="go-stage" data-section="about" href="#about">
-            <span class="go-stage-icon">○</span>
-            <span class="go-stage-name" data-tr="BÖLÜM 01 — HAKKIMDA" data-en="STAGE 01 — ABOUT">BÖLÜM 01 — HAKKIMDA</span>
-            <span class="go-stage-arrow" style="margin-left:auto;font-size:11px;color:var(--accent1);opacity:0;transition:opacity 0.3s;">↑</span>
-          </a>
-          <a class="go-stage" data-section="skills" href="#skills">
-            <span class="go-stage-icon">○</span>
-            <span class="go-stage-name" data-tr="BÖLÜM 02 — BECERİLER" data-en="STAGE 02 — SKILLS">BÖLÜM 02 — BECERİLER</span>
-            <span class="go-stage-arrow" style="margin-left:auto;font-size:11px;color:var(--accent1);opacity:0;transition:opacity 0.3s;">↑</span>
-          </a>
-          <a class="go-stage" data-section="videos" href="#videos">
-            <span class="go-stage-icon">○</span>
-            <span class="go-stage-name" data-tr="BÖLÜM 03 — ÇALIŞMALAR" data-en="STAGE 03 — WORK">BÖLÜM 03 — ÇALIŞMALAR</span>
-            <span class="go-stage-arrow" style="margin-left:auto;font-size:11px;color:var(--accent1);opacity:0;transition:opacity 0.3s;">↑</span>
-          </a>
-          <a class="go-stage" data-section="timeline" href="#timeline">
-            <span class="go-stage-icon">○</span>
-            <span class="go-stage-name" data-tr="BÖLÜM 04 — DENEYİM" data-en="STAGE 04 — EXPERIENCE">BÖLÜM 04 — DENEYİM</span>
-            <span class="go-stage-arrow" style="margin-left:auto;font-size:11px;color:var(--accent1);opacity:0;transition:opacity 0.3s;">↑</span>
-          </a>
-
-        </div>
-
-        <!-- Locked CTA -->
-        <div id="go-cta-locked" class="go-cta go-cta-locked">
-          <span class="go-cta-bracket">🔒</span>
-          <span id="go-locked-text" data-tr="İletişim bilgilerini görmek için tüm bölümleri tamamlayın" data-en="Complete all stages to see contact info">İletişim bilgilerini görmek için tüm bölümleri tamamlayın</span>
-        </div>
-        <!-- Unlocked CTA -->
-        <a href="#"  class="go-cta go-cta-unlocked" id="go-cta-unlocked" style="display:none;">
+        <div class="go-title" data-tr="İLETİŞİME GEÇ" data-en="GET IN TOUCH">İLETİŞİME GEÇ</div>
+        <div class="go-sub" data-tr="Yeni projeler için müsaitim." data-en="Available for new projects.">Yeni projeler için müsaitim.</div>
+        <a href="card.html" target="_blank" rel="noopener" class="go-cta">
           <span class="go-cta-bracket">&gt;&gt;</span>
-          <span data-tr="İLETİŞİM BİLGİLERİNE ULAŞ →" data-en="ACCESS CONTACT INFO →">İLETİŞİM BİLGİLERİNE ULAŞ →</span>
+          <span data-tr="İLETİŞİM BİLGİLERİ →" data-en="CONTACT INFO →">İLETİŞİM BİLGİLERİ →</span>
           <span class="go-cta-blink">_</span>
         </a>
-        <div class="go-copyright">© 2025 AYKUT TÜZEMEN</div>
+        <div class="go-copyright">© 2026 AYKUT TÜZEMEN</div>
       </div>
     </div>
   </div>
@@ -3608,8 +3427,6 @@
     if (e.key === 'Escape') {
       closeVideoModal({target: document.getElementById('video-modal')});
       closeMamaplusGallery();
-      var cm = document.getElementById('cekim-modal');
-      if (cm) { cm.style.display = 'none'; document.body.style.overflow = ''; }
     }
   });
 
@@ -3674,19 +3491,12 @@
     observer.observe(el);
   });
 
-  // SKILL BAR ANIMATION
-  var barObserver = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (entry.isIntersecting) {
-        entry.target.querySelectorAll('.skill-bar-fill').forEach(function(bar) {
-          bar.classList.add('animate');
-        });
-      }
+  // SERVICE CARDS → jump to projects with matching filter
+  document.querySelectorAll('[data-goto-filter]').forEach(function(card) {
+    card.addEventListener('click', function() {
+      var btn = document.querySelector('.filter-btn[data-filter="' + card.getAttribute('data-goto-filter') + '"]');
+      if (btn) btn.click();
     });
-  }, { threshold: 0.2 });
-
-  document.querySelectorAll('.skill-categories').forEach(function(el) {
-    barObserver.observe(el);
   });
 
   // LANGUAGE TOGGLE
@@ -3721,7 +3531,7 @@
       pIdx = 0; cIdx = 0; deleting = false;
       // Switch terminal
       terminalLines = lang === 'en' ? terminalLinesEN : terminalLinesTR;
-      initTerminal();
+      if (document.getElementById('terminal-body').childNodes.length) initTerminal();
       // Switch UI language
       setLang(lang);
     });
@@ -3830,13 +3640,7 @@
     });
   });
 
-  // SPLASH & SECTION UNLOCK
-  var gameStarted = false;
-  var unlockedSections = [];
-  var sectionOrder = ['about', 'skills', 'videos', 'timeline', 'contact'];
-  var nextUnlock = 0;
-
-  // Start game
+  // SPLASH
   document.getElementById('splash-btn').addEventListener('click', function() {
     var splashEl = document.getElementById('splash');
     var splashBtn = document.getElementById('splash-btn');
@@ -3854,7 +3658,7 @@
       { pct: 32, status: 'BUILDING TIMELINE...' },
       { pct: 55, status: 'LOADING SKILLS...' },
       { pct: 71, status: 'IMPORTING PROJECTS...' },
-      { pct: 88, status: 'INITIALIZING HUD...' },
+      { pct: 88, status: 'LOADING SHOWREEL...' },
       { pct: 100, status: 'READY.' },
     ];
 
@@ -3874,52 +3678,7 @@
       setTimeout(runStep, i === steps.length ? 300 : Math.random() * 80 + 60);
     }
     runStep();
-    document.getElementById('mission-hud').classList.add('visible');
-    gameStarted = true;
-
-    // Unlock first section (about) after splash fades
-    setTimeout(function() {
-      unlockSection('about');
-    }, 600);
   });
-
-  function unlockSection(id) {
-    var el = document.getElementById(id);
-    if (!el) return;
-    el.classList.add('unlocked');
-    unlockedSections.push(id);
-    
-
-    // Mark previous as done in HUD
-    var idx = sectionOrder.indexOf(id);
-    if (idx > 0) {
-      var prevId = sectionOrder[idx - 1];
-      var prevItem = document.querySelector('.mission-item[data-mission="' + prevId + '"]');
-      if (prevItem) { prevItem.classList.remove('active'); prevItem.classList.add('done'); }
-    }
-
-    // Update mission HUD
-    updateMissionHUD(id);
-
-    // Section-specific inits
-    if (id === 'about') { setTimeout(initTerminal, 500); setTimeout(animateCounters, 300); }
-  }
-
-  function updateMissionHUD(justUnlocked) {
-    document.querySelectorAll('.mission-item').forEach(function(item) {
-      var m = item.getAttribute('data-mission');
-      item.classList.remove('active', 'done');
-      var mIdx = sectionOrder.indexOf(m);
-      var justIdx = sectionOrder.indexOf(justUnlocked);
-      if (mIdx < justIdx) {
-        item.classList.add('done');
-      } else if (m === justUnlocked) {
-        item.classList.add('active');
-      }
-    });
-  }
-
-
 
   // PLAY VIDEO
   function playVideo(el, videoId) {
@@ -3955,56 +3714,61 @@
   var terminalLinesTR = [
     { type: 'prompt', cmd: 'whoami', delay: 300 },
     { type: 'out', text: 'Alpagut Aykut Tüzemen', delay: 600 },
-    { type: 'prompt', cmd: 'cat ./title.txt', delay: 1200 },
-    { type: 'out', text: 'AI Artist & Video Editor', delay: 1500 },
-    { type: 'out', text: 'Motion Designer', delay: 1800 },
-    { type: 'prompt', cmd: 'ls ./skills', delay: 2400 },
-    { type: 'out', text: 'After_Effects/  Kling/  Unreal_Engine/', delay: 2700 },
-    { type: 'out', text: 'Midjourney/     Runway/  Higgsfield/', delay: 3000 },
-    { type: 'prompt', cmd: 'cat ./experience.log', delay: 3600 },
-    { type: 'out', text: '[2018] MozartCultures — Yayın Yönetmeni', delay: 3900 },
-    { type: 'out', text: '[2020] CapDogs — Co-Founder', delay: 4100 },
-    { type: 'out', text: '[2021] Alaaddin — Motion Designer', delay: 4300 },
-    { type: 'out', text: '[2022] Navras — Unreal Eğitmeni', delay: 4500 },
-    { type: 'out', text: '[2024] Adisebaba — AI Artist', delay: 4700 },
-    { type: 'prompt', cmd: 'check --status', delay: 5300 },
-    { type: 'green', text: '✓ Müsait: Yeni projeler için açık', delay: 5600 },
-    { type: 'prompt', cmd: '', delay: 6500, cursor: true },
+    { type: 'out', text: 'AI Artist & Video Editor · Motion Designer', delay: 800 },
+    { type: 'prompt', cmd: 'ls ./tools', delay: 1200 },
+    { type: 'out', text: 'Higgsfield/  Kling/  Veo/', delay: 1500 },
+    { type: 'out', text: 'Seedance/  Nano_Banana/', delay: 1650 },
+    { type: 'out', text: 'Claude_Code/  After_Effects/', delay: 1800 },
+    { type: 'prompt', cmd: 'cat ./experience.log', delay: 2300 },
+    { type: 'job', date: '2023 → şimdi', now: true, company: 'Adisebaba Animasyon', role: 'AI Artist & Video Editor', delay: 2600 },
+    { type: 'job', date: '2018 → şimdi', now: true, company: 'MozartCultures', role: 'Genel Yayın Yönetmeni (gönüllü)', delay: 2850 },
+    { type: 'job', date: '2022 – 2024', now: false, company: 'Navras Akademi', role: 'Unreal Engine Eğitmeni', delay: 3100 },
+    { type: 'job', date: '2021 – 2023', now: false, company: 'Alaaddin', role: 'Motion Designer', delay: 3350 },
+    { type: 'job', date: '2020', now: false, company: 'CapDogs', role: 'Co-Founder', delay: 3600 },
+    { type: 'prompt', cmd: 'check --status', delay: 4250 },
+    { type: 'green', text: '✓ Müsait: Yeni projeler için açık', delay: 4550 },
+    { type: 'prompt', cmd: '', delay: 5250, cursor: true },
   ];
   var terminalLinesEN = [
     { type: 'prompt', cmd: 'whoami', delay: 300 },
     { type: 'out', text: 'Alpagut Aykut Tüzemen', delay: 600 },
-    { type: 'prompt', cmd: 'cat ./title.txt', delay: 1200 },
-    { type: 'out', text: 'AI Artist & Video Editor', delay: 1500 },
-    { type: 'out', text: 'Motion Designer', delay: 1800 },
-    { type: 'prompt', cmd: 'ls ./skills', delay: 2400 },
-    { type: 'out', text: 'After_Effects/  Kling/  Unreal_Engine/', delay: 2700 },
-    { type: 'out', text: 'Midjourney/     Runway/  Higgsfield/', delay: 3000 },
-    { type: 'prompt', cmd: 'cat ./experience.log', delay: 3600 },
-    { type: 'out', text: '[2018] MozartCultures — Broadcast Director', delay: 3900 },
-    { type: 'out', text: '[2020] CapDogs — Co-Founder', delay: 4100 },
-    { type: 'out', text: '[2021] Alaaddin — Motion Designer', delay: 4300 },
-    { type: 'out', text: '[2022] Navras — Unreal Instructor', delay: 4500 },
-    { type: 'out', text: '[2024] Adisebaba — AI Artist', delay: 4700 },
-    { type: 'prompt', cmd: 'check --status', delay: 5300 },
-    { type: 'green', text: '✓ Available: Open for new projects', delay: 5600 },
-    { type: 'prompt', cmd: '', delay: 6500, cursor: true },
+    { type: 'out', text: 'AI Artist & Video Editor · Motion Designer', delay: 800 },
+    { type: 'prompt', cmd: 'ls ./tools', delay: 1200 },
+    { type: 'out', text: 'Higgsfield/  Kling/  Veo/', delay: 1500 },
+    { type: 'out', text: 'Seedance/  Nano_Banana/', delay: 1650 },
+    { type: 'out', text: 'Claude_Code/  After_Effects/', delay: 1800 },
+    { type: 'prompt', cmd: 'cat ./experience.log', delay: 2300 },
+    { type: 'job', date: '2023 → now', now: true, company: 'Adisebaba Animasyon', role: 'AI Artist & Video Editor', delay: 2600 },
+    { type: 'job', date: '2018 → now', now: true, company: 'MozartCultures', role: 'Editor-in-Chief (volunteer)', delay: 2850 },
+    { type: 'job', date: '2022 – 2024', now: false, company: 'Navras Akademi', role: 'Unreal Engine Instructor', delay: 3100 },
+    { type: 'job', date: '2021 – 2023', now: false, company: 'Alaaddin', role: 'Motion Designer', delay: 3350 },
+    { type: 'job', date: '2020', now: false, company: 'CapDogs', role: 'Co-Founder', delay: 3600 },
+    { type: 'prompt', cmd: 'check --status', delay: 4250 },
+    { type: 'green', text: '✓ Available: Open for new projects', delay: 4550 },
+    { type: 'prompt', cmd: '', delay: 5250, cursor: true },
   ];
   var terminalLines = terminalLinesTR;
 
+  var terminalTimers = [];
   function initTerminal() {
     var body = document.getElementById('terminal-body');
     if (!body) return;
+    terminalTimers.forEach(clearTimeout);
+    terminalTimers = [];
     body.innerHTML = '';
 
     terminalLines.forEach(function(line) {
-      setTimeout(function() {
+      terminalTimers.push(setTimeout(function() {
         var span = document.createElement('span');
         span.className = 't-line';
 
         if (line.type === 'prompt') {
           span.innerHTML = '<span class="t-prompt">❯ </span><span class="t-cmd">' + line.cmd + '</span>' +
             (line.cursor ? '<span class="t-cursor"></span>' : '');
+        } else if (line.type === 'job') {
+          span.className = 't-line t-job';
+          span.innerHTML = '<span class="t-date' + (line.now ? ' now' : '') + '">' + line.date + '</span>' +
+            '<span><span class="t-company">' + line.company + '</span><span class="t-role">' + line.role + '</span></span>';
         } else if (line.type === 'green') {
           span.innerHTML = '<span class="t-green">' + line.text + '</span>';
         } else {
@@ -4016,8 +3780,7 @@
         if (oldCursor) oldCursor.remove();
 
         body.appendChild(span);
-        body.scrollTop = body.scrollHeight;
-      }, line.delay);
+      }, line.delay));
     });
   }
 
@@ -4028,131 +3791,17 @@
     wrap.style.cursor = 'default';
   }
 
-  // XP SYSTEM
-  var totalXPMax = 900;
-  var currentHudXP = 0;
-  var currentHudLevel = 1;
-
-  function hudLevelFromXP(xp) {
-    if (xp < 150) return 1;
-    if (xp < 350) return 2;
-    if (xp < 600) return 3;
-    return 4;
-  }
-
-  function showXPPopup(xp) {
-    var el = document.getElementById('xp-popup');
-    if (!el) return;
-    el.textContent = '+' + xp + ' XP';
-    el.classList.remove('show');
-    void el.offsetWidth;
-    el.classList.add('show');
-    setTimeout(function() { el.classList.remove('show'); }, 1800);
-  }
-
-  function awardXP(missionEl) {
-    var xp = parseInt(missionEl.getAttribute('data-xp')) || 0;
-    if (!xp) return;
-    currentHudXP += xp;
-    var pct = Math.min(100, (currentHudXP / totalXPMax) * 100);
-    var fillEl = document.getElementById('hud-xp-fill');
-    var textEl = document.getElementById('hud-xp-text');
-    if (fillEl) fillEl.style.width = pct + '%';
-    if (textEl) textEl.textContent = currentHudXP + ' XP';
-    var newLevel = hudLevelFromXP(currentHudXP);
-    if (newLevel !== currentHudLevel) {
-      currentHudLevel = newLevel;
-      var lvlEl = document.getElementById('hud-level');
-      if (lvlEl) {
-        lvlEl.textContent = currentHudLevel;
-        lvlEl.style.transform = 'scale(1.5)';
-        setTimeout(function() { lvlEl.style.transform = 'scale(1)'; }, 500);
-      }
-    }
-    showXPPopup(xp);
-  }
-
-  // FINISH GAME
-  function finishGame() {
-    // Only award XP for sections that were properly unlocked (not skipped)
-    // Don't auto-award skipped sections
-    document.querySelectorAll('.mission-item').forEach(function(item) {
-      if (item.classList.contains('done')) {
-        // already awarded
-      }
+  // ABOUT: terminal + counters play when they come into view
+  var aboutObserver = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (!entry.isIntersecting) return;
+      if (entry.target.id === 'about-terminal') initTerminal(); else animateCounters();
+      aboutObserver.unobserve(entry.target);
     });
-    // Update stage tracker count to 4
-    var countEl = document.getElementById('completed-count');
-    var rankEl = document.getElementById('player-rank');
-    if (countEl) countEl.textContent = '4';
-    // Calculate score percentage
-    var pct = Math.round((currentHudXP / totalXPMax) * 100);
-    var rank = pct >= 100 ? 'S+' : pct >= 75 ? 'A' : pct >= 50 ? 'B' : 'C';
-    if (rankEl) rankEl.textContent = rank;
-    // Show score message
-    var scoreMsg = document.getElementById('go-score-msg');
-    if (scoreMsg) {
-      if (pct >= 100) scoreMsg.textContent = 'Mükemmel! Beni tam olarak tanıdın! 🏆';
-      else if (pct >= 75) scoreMsg.textContent = 'Beni ' + pct + '% tanıdın. Bazı bölümleri atladın.';
-      else if (pct >= 50) scoreMsg.textContent = 'Beni ' + pct + '% tanıdın. Daha çok keşfedebilirdin!';
-      else scoreMsg.textContent = 'Beni sadece ' + pct + '% tanıdın. Geri dön, keşfet! 👀';
-    }
-    // Update stage items in footer
-    document.querySelectorAll('.go-stage').forEach(function(s) {
-      s.classList.add('done');
-      s.querySelector('.go-stage-icon').textContent = '✓';
-    });
-    // Show unlock CTA
-    var locked = document.getElementById('go-cta-locked');
-    var unlocked = document.getElementById('go-cta-unlocked');
-    if (locked) locked.style.display = 'none';
-    if (unlocked) unlocked.style.display = 'inline-flex';
-    // Check if all 4 sections completed
-    var allDone = unlockedSections.indexOf('about') !== -1 &&
-                  unlockedSections.indexOf('skills') !== -1 &&
-                  unlockedSections.indexOf('videos') !== -1 &&
-                  unlockedSections.indexOf('timeline') !== -1;
-
-    // Update title based on completion
-    var titleEl = document.getElementById('go-title');
-    var subEl = document.getElementById('go-sub');
-    if (titleEl && allDone) {
-      titleEl.classList.add('congrats');
-      titleEl.setAttribute('data-tr', 'TEBRİKLER');
-      titleEl.textContent = 'TEBRİKLER';
-      // Add subtitle
-      var sub = document.createElement('div');
-      sub.className = 'go-subtitle-congrats';
-      sub.setAttribute('data-tr', '// TÜM BÖLÜMLER TAMAMLANDI — TAM PUAN');
-      sub.textContent = '// TÜM BÖLÜMLER TAMAMLANDI — TAM PUAN';
-      titleEl.parentNode.insertBefore(sub, titleEl.nextSibling);
-    } else if (titleEl) {
-      titleEl.textContent = 'OYUN BİTTİ';
-    }
-    if (subEl && allDone) {
-      subEl.textContent = 'Portfolyoyu eksiksiz tamamladın. Beni tam olarak tanıdın!';
-    }
-
-    // Show + scroll to footer
-    var footer = document.querySelector('footer');
-    footer.style.display = 'block';
-    setTimeout(function() {
-      footer.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }, 300);
-  }
-
-  // NEXT LEVEL BUTTON
-  function goNextLevel(nextId) {
-    // Unlock if not already
-    if (unlockedSections.indexOf(nextId) === -1) {
-      unlockSection(nextId);
-    }
-    // Scroll to next section
-    setTimeout(function() {
-      var el = document.getElementById(nextId);
-      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }, 400);
-  }
+  }, { threshold: 0.35 });
+  [document.getElementById('about-terminal'), document.querySelector('.about-stats')].forEach(function(el) {
+    if (el) aboutObserver.observe(el);
+  });
 
   // TIMELINE ANIMATION
   var timelineObserver = new IntersectionObserver(function(entries) {
@@ -4173,65 +3822,22 @@
     if (el) timelineObserver.observe(el);
   });
 
-  // STAGE TRACKER
-  var completedSections = {};
-  var allSections = ['about', 'skills', 'videos', 'timeline'];
-  var ranks = ['—', 'D', 'C', 'B', 'A', 'S+'];
-
-  var stageObserver = new IntersectionObserver(function(entries) {
-    entries.forEach(function(entry) {
-      if (entry.isIntersecting) {
-        var id = entry.target.getAttribute('id');
-        if (id && allSections.indexOf(id) !== -1 && !completedSections[id]) {
-          completedSections[id] = true;
-
-          // Mark stage as done
-          var stageEl = document.querySelector('.go-stage[data-section="' + id + '"]');
-          if (stageEl) {
-            stageEl.classList.add('done');
-            stageEl.querySelector('.go-stage-icon').textContent = '✓';
-          }
-
-          // Update count & rank
-          var count = Object.keys(completedSections).length;
-          var countEl = document.getElementById('completed-count');
-          var rankEl = document.getElementById('player-rank');
-          if (countEl) countEl.textContent = count;
-          if (rankEl) rankEl.textContent = ranks[count] || 'S+';
-
-          // Unlock CTA if all done
-          if (count === allSections.length) {
-            setTimeout(function() {
-              var locked = document.getElementById('go-cta-locked');
-              var unlocked = document.getElementById('go-cta-unlocked');
-              if (locked) locked.style.display = 'none';
-              if (unlocked) unlocked.style.display = 'inline-flex';
-            }, 600);
-          }
-        }
-      }
-    });
-  }, { threshold: 0.15 });
-
-  allSections.forEach(function(id) {
-    var el = document.getElementById(id);
-    if (el) stageObserver.observe(el);
-  });
-
-
-
-  // FOOTER TIMER — time spent on page
-  var startTime = Date.now();
-  setInterval(function() {
-    var elapsed = Math.floor((Date.now() - startTime) / 1000);
-    var m = Math.floor(elapsed / 60).toString().padStart(2, '0');
-    var s = (elapsed % 60).toString().padStart(2, '0');
-    var el = document.getElementById('footer-time');
-    if (el) el.textContent = m + ':' + s;
-  }, 1000);
+  // CONTACT DOCK: visible after the hero, hidden once the contact footer is on screen
+  var contactDock = document.getElementById('contact-dock');
+  var footerInView = false;
+  function updateDock() {
+    var splash = document.getElementById('splash');
+    var splashGone = !splash || splash.style.display === 'none';
+    contactDock.classList.toggle('visible', splashGone && window.scrollY > window.innerHeight * 0.5 && !footerInView);
+  }
+  new IntersectionObserver(function(entries) {
+    footerInView = entries[0].isIntersecting;
+    updateDock();
+  }, { threshold: 0.05 }).observe(document.querySelector('footer'));
+  window.addEventListener('scroll', updateDock, { passive: true });
 
   // NAV active highlight on scroll
-  var navSections = document.querySelectorAll('section[id]');
+  var navSections = document.querySelectorAll('section[id], footer[id]');
   var navLinks    = document.querySelectorAll('.nav-links a');
 
   window.addEventListener('scroll', function() {
@@ -4239,8 +3845,10 @@
     navSections.forEach(function(s) {
       if (window.scrollY >= s.offsetTop - 120) current = s.id;
     });
+    // footer is shorter than the viewport, so treat the page bottom as Contact
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 40) current = 'contact';
     navLinks.forEach(function(a) {
-      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--text)' : '';
+      a.classList.toggle('active-link', a.getAttribute('href') === '#' + current);
     });
   });
 
@@ -4288,71 +3896,35 @@
   });
 
 
-  // Çekim İşleri gallery
-  var cekimTrigger = document.getElementById('cekim-trigger');
-  if (cekimTrigger) {
-    cekimTrigger.addEventListener('click', function() {
-      var modal = document.getElementById('cekim-modal');
-      if (modal) { modal.style.display = 'block'; document.body.style.overflow = 'hidden'; }
-
-   // Çekim İşleri trigger card
-   var cekimTrigger = document.getElementById('cekim-trigger');
-   if (cekimTrigger) {
-     cekimTrigger.addEventListener('click', function() {
-       var modal = document.getElementById('cekim-modal');
-       if (modal) { modal.style.display = 'block'; document.body.style.overflow = 'hidden'; }
-     });
-   }
-
-   // Çekim İşleri close button
-   var cekimCloseBtn = document.getElementById('cekim-close-btn');
-   if (cekimCloseBtn) {
-     cekimCloseBtn.addEventListener('click', function() {
-       var modal = document.getElementById('cekim-modal');
-       if (modal) { modal.style.display = 'none'; document.body.style.overflow = ''; }
-     });
-   }
-
-   // Çekim İşleri backdrop click
-   var cekimModal = document.getElementById('cekim-modal');
-   if (cekimModal) {
-     cekimModal.addEventListener('click', function(e) {
-       if (e.target === this) { this.style.display = 'none'; document.body.style.overflow = ''; }
-     });
-   }
-
-   // Çekim İşleri video cards
-   document.querySelectorAll('.mamaplus-video-card[data-cekim-yt]').forEach(function(card) {
-     card.addEventListener('click', function() {
-       var ytId = card.getAttribute('data-cekim-yt');
-       var modal = document.getElementById('cekim-modal');
-       if (modal) modal.style.display = 'none';
-       setTimeout(function() { openVideo(ytId); }, 300);
-     });
-   });
-
-    });
+  // Collection cards (e.g. Alper Kul episodes) — open their gallery modal
+  function closeCollection(modal) {
+    modal.style.display = 'none';
+    document.body.style.overflow = '';
   }
-  var cekimCloseBtn = document.getElementById('cekim-close-btn');
-  if (cekimCloseBtn) {
-    cekimCloseBtn.addEventListener('click', function() {
-      var modal = document.getElementById('cekim-modal');
-      if (modal) { modal.style.display = 'none'; document.body.style.overflow = ''; }
-    });
-  }
-  var cekimModal = document.getElementById('cekim-modal');
-  if (cekimModal) {
-    cekimModal.addEventListener('click', function(e) {
-      if (e.target === this) { this.style.display = 'none'; document.body.style.overflow = ''; }
-    });
-  }
-  document.querySelectorAll('.mamaplus-video-card[data-cekim-yt]').forEach(function(card) {
+  document.querySelectorAll('[data-open-modal]').forEach(function(card) {
     card.addEventListener('click', function() {
-      var ytId = card.getAttribute('data-cekim-yt');
-      var modal = document.getElementById('cekim-modal');
-      if (modal) { modal.style.display = 'none'; }
+      var modal = document.getElementById(card.getAttribute('data-open-modal'));
+      if (modal) { modal.style.display = 'block'; document.body.style.overflow = 'hidden'; }
+    });
+  });
+  document.querySelectorAll('[data-close-modal]').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      closeCollection(document.getElementById(btn.getAttribute('data-close-modal')));
+    });
+  });
+  document.querySelectorAll('[data-col-yt]').forEach(function(card) {
+    card.addEventListener('click', function() {
+      closeCollection(card.closest('.mamaplus-modal'));
+      var ytId = card.getAttribute('data-col-yt');
       setTimeout(function() { openVideo(ytId); }, 300);
     });
+  });
+  var alperkulModal = document.getElementById('alperkul-modal');
+  alperkulModal.addEventListener('click', function(e) {
+    if (e.target === alperkulModal) closeCollection(alperkulModal);
+  });
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && alperkulModal.style.display === 'block') closeCollection(alperkulModal);
   });
 
   // Bi Dakka Anlat — external link
@@ -4362,30 +3934,6 @@
       window.open(card.getAttribute('data-link'), '_blank');
     });
   });
-
-  // Next level buttons
-  document.querySelectorAll('.next-level-btn[data-next]').forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      goNextLevel(btn.getAttribute('data-next'));
-    });
-  });
-
-  // Finish game button
-  var finishBtn = document.getElementById('finish-game-btn');
-  if (finishBtn) {
-    finishBtn.addEventListener('click', function() {
-      finishGame();
-    });
-  }
-
-  // Contact card link
-  var contactLink = document.getElementById('go-cta-unlocked');
-  if (contactLink) {
-    contactLink.addEventListener('click', function(e) {
-      e.preventDefault();
-      window.open('card.html', '_blank');
-    });
-  }
 
   // Video modal close button
   var videoCloseBtn = document.getElementById('video-modal-close-btn');

@@ -2,16 +2,30 @@
 <html lang="tr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aykut Tüzemen — Kartvizit</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Alpagut Aykut Tüzemen — Dijital Kartvizit</title>
+<meta name="description" content="Alpagut Aykut Tüzemen — AI Artist, Video Editor & Motion Designer. İletişim bilgileri: mail, telefon, WhatsApp, LinkedIn.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="canonical" href="https://aykuttuzemen.com/card.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff6b35'/%3E%3Cstop offset='1' stop-color='%23ff3d6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='26' text-anchor='middle' fill='url(%23g)'%3EAAT%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Alpagut Aykut Tüzemen — Dijital Kartvizit">
+<meta property="og:description" content="AI Artist & Video Editor · Motion Designer">
+<meta property="og:url" content="https://aykuttuzemen.com/card.html">
+<meta property="og:image" content="https://aykuttuzemen.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aykuttuzemen.com/og-image.png">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0a0a0a;
     --surface: #111;
-    --border: rgba(255,255,255,0.07);
+    --border: rgba(255,255,255,0.08);
     --text: #f0ede8;
-    --muted: #666;
+    --muted: #8a8a8a;
     --accent1: #ff6b35;
     --accent2: #ff3d6b;
     --accent3: #ffb347;
@@ -20,17 +34,21 @@
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+  html { -webkit-text-size-adjust: 100%; }
+
   body {
     background: var(--bg);
     color: var(--text);
     font-family: 'DM Sans', sans-serif;
     font-weight: 300;
     min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 24px;
-    overflow: hidden;
+    padding: max(24px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom));
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
   }
 
   /* Ambient background */
@@ -38,7 +56,7 @@
     position: fixed;
     inset: 0;
     background:
-      radial-gradient(ellipse 60% 60% at 50% 50%, rgba(255,107,53,0.06) 0%, transparent 70%);
+      radial-gradient(ellipse 60% 60% at 50% 50%, rgba(255,107,53,0.07) 0%, transparent 70%);
     pointer-events: none;
   }
 
@@ -88,20 +106,26 @@
   .card::before { top: 8px; left: 8px; border-width: 1px 0 0 1px; }
   .card::after  { bottom: 8px; right: 8px; border-width: 0 1px 1px 0; }
 
-  .card-inner { padding: 40px 36px 36px; }
+  .card-inner { padding: 36px 32px 28px; }
 
   /* Header */
-  .card-header { margin-bottom: 32px; }
+  .card-header { position: relative; margin-bottom: 26px; }
+
+  .card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+  }
 
   .card-tag {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    font-size: 10px;
+    font-size: 11px;
     letter-spacing: 2.5px;
     text-transform: uppercase;
     color: var(--accent1);
-    margin-bottom: 16px;
     font-family: 'Courier New', monospace;
   }
   .card-tag::before {
@@ -117,9 +141,31 @@
     50% { opacity:0.5; transform:scale(0.8); }
   }
 
+  /* Language toggle */
+  .lang-toggle {
+    display: flex;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .lang-toggle button {
+    background: none;
+    border: none;
+    color: var(--muted);
+    font-family: 'Courier New', monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    padding: 6px 9px;
+    cursor: pointer;
+  }
+  .lang-toggle button.active {
+    background: rgba(255,107,53,0.12);
+    color: var(--accent1);
+  }
+
   .card-name {
     font-family: 'Bebas Neue', sans-serif;
-    font-size: 42px;
+    font-size: 46px;
     letter-spacing: 2px;
     line-height: 0.95;
     margin-bottom: 10px;
@@ -139,21 +185,56 @@
     margin-top: 12px;
   }
   .card-role {
-    padding: 4px 10px;
+    padding: 5px 10px;
     border: 1px solid var(--border);
     border-radius: 2px;
-    font-size: 10px;
+    font-size: 11px;
     letter-spacing: 1.5px;
     text-transform: uppercase;
     color: var(--muted);
     font-family: 'Courier New', monospace;
   }
 
+  /* Quick actions */
+  .card-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 50px;
+    padding: 12px 14px;
+    border: 1px solid rgba(255,107,53,0.25);
+    border-radius: 2px;
+    background: rgba(255,107,53,0.04);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.25s, border-color 0.25s, transform 0.15s;
+  }
+  .action-btn:active { transform: scale(0.98); }
+  .action-btn.primary {
+    grid-column: 1 / -1;
+    background: var(--grad);
+    border-color: transparent;
+    color: #0a0a0a;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+  }
+  .action-btn svg { flex-shrink: 0; }
+
   /* Divider */
   .card-divider {
     height: 1px;
     background: linear-gradient(to right, rgba(255,107,53,0.3), transparent);
-    margin: 28px 0;
+    margin: 24px 0 18px;
   }
 
   /* Contact items */
@@ -163,7 +244,8 @@
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 12px 14px;
+    min-height: 60px;
+    padding: 10px 12px;
     border: 1px solid transparent;
     border-radius: 2px;
     text-decoration: none;
@@ -182,15 +264,12 @@
     transition: transform 0.25s;
     transform-origin: bottom;
   }
-  .contact-item:hover {
-    border-color: rgba(255,107,53,0.2);
-    background: rgba(255,107,53,0.04);
-    transform: translateX(4px);
+  .contact-item:active {
+    background: rgba(255,107,53,0.06);
   }
-  .contact-item:hover::before { transform: scaleY(1); }
 
   .contact-icon {
-    width: 36px; height: 36px;
+    width: 40px; height: 40px;
     border: 1px solid var(--border);
     border-radius: 2px;
     display: flex;
@@ -200,79 +279,147 @@
     background: rgba(255,255,255,0.02);
     transition: border-color 0.25s;
   }
-  .contact-item:hover .contact-icon { border-color: rgba(255,107,53,0.3); }
 
-  .contact-info { flex: 1; }
+  .contact-info { flex: 1; min-width: 0; }
   .contact-label {
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 2px;
     text-transform: uppercase;
     color: var(--muted);
     font-family: 'Courier New', monospace;
-    margin-bottom: 2px;
+    margin-bottom: 3px;
   }
   .contact-value {
-    font-size: 13px;
+    font-size: 15px;
     color: var(--text);
     font-weight: 400;
+    overflow-wrap: anywhere;
   }
 
   .contact-arrow {
     color: var(--muted);
-    font-size: 12px;
-    opacity: 0;
+    font-size: 13px;
+    opacity: 0.5;
     transition: opacity 0.25s, transform 0.25s;
-    transform: translateX(-4px);
   }
-  .contact-item:hover .contact-arrow {
-    opacity: 1;
-    transform: translateX(0);
+
+  @media (hover: hover) {
+    .action-btn:not(.primary):hover {
+      background: rgba(255,107,53,0.1);
+      border-color: rgba(255,107,53,0.45);
+    }
+    .action-btn.primary:hover { filter: brightness(1.08); }
+    .contact-item:hover {
+      border-color: rgba(255,107,53,0.2);
+      background: rgba(255,107,53,0.04);
+      transform: translateX(4px);
+    }
+    .contact-item:hover::before { transform: scaleY(1); }
+    .contact-item:hover .contact-icon { border-color: rgba(255,107,53,0.3); }
+    .contact-item:hover .contact-arrow { opacity: 1; color: var(--accent1); }
+  }
+
+  /* Portfolio CTA */
+  .card-portfolio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 16px 18px;
+    border: 1px solid rgba(255,107,53,0.3);
+    border-radius: 2px;
+    text-decoration: none;
+    color: var(--text);
+    background: linear-gradient(135deg, rgba(255,107,53,0.08), rgba(255,61,107,0.04));
+    transition: border-color 0.25s, background 0.25s;
+  }
+  .card-portfolio-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    letter-spacing: 1.5px;
+    line-height: 1;
+  }
+  .card-portfolio-sub {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  .card-portfolio-arrow {
+    font-size: 20px;
+    color: var(--accent1);
+    transition: transform 0.25s;
+  }
+  @media (hover: hover) {
+    .card-portfolio:hover { border-color: rgba(255,107,53,0.6); }
+    .card-portfolio:hover .card-portfolio-arrow { transform: translateX(4px); }
   }
 
   /* Footer */
   .card-footer {
-    margin-top: 28px;
-    padding-top: 20px;
+    margin-top: 22px;
+    padding-top: 16px;
     border-top: 1px solid var(--border);
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 12px;
   }
   .card-footer-left {
     font-size: 10px;
     letter-spacing: 1.5px;
-    color: rgba(255,255,255,0.15);
+    color: rgba(255,255,255,0.25);
     font-family: 'Courier New', monospace;
     text-transform: uppercase;
+    white-space: nowrap;
   }
-  .card-back {
-    font-size: 10px;
-    letter-spacing: 1.5px;
-    color: var(--muted);
-    text-decoration: none;
-    font-family: 'Courier New', monospace;
-    text-transform: uppercase;
-    transition: color 0.25s;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
-  .card-back:hover { color: var(--accent1); }
 
-  /* Typewriter at bottom */
+  /* Typewriter */
   .card-prompt {
-    margin-top: 16px;
     font-family: 'Courier New', monospace;
-    font-size: 10px;
-    color: rgba(255,107,53,0.4);
+    font-size: 11px;
+    color: rgba(255,107,53,0.55);
     letter-spacing: 1px;
     height: 16px;
+    white-space: nowrap;
+    overflow: hidden;
+    flex: 1;
+    min-width: 0;
   }
   .card-prompt-cursor {
     animation: blink 0.7s step-end infinite;
   }
   @keyframes blink {
     0%,100% { opacity:1; } 50% { opacity:0; }
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: max(24px, env(safe-area-inset-bottom));
+    transform: translate(-50%, 20px);
+    background: #161616;
+    border: 1px solid rgba(255,107,53,0.35);
+    color: var(--text);
+    font-size: 13px;
+    padding: 10px 16px;
+    border-radius: 2px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s, transform 0.25s;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 380px) {
+    .card-inner { padding: 30px 20px 24px; }
+    .card-name { font-size: 40px; }
+    .contact-item { gap: 12px; padding: 10px 8px; }
+    .contact-value { font-size: 14px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card { animation: none; opacity: 1; }
+    .card-tag::before, .card-prompt-cursor { animation: none; }
   }
 </style>
 </head>
@@ -281,21 +428,42 @@
 <div class="bg-glow"></div>
 <div class="bg-scan"></div>
 
-<div class="card">
+<main class="card">
   <div class="card-bar"></div>
   <div class="card-inner">
 
     <!-- Header -->
-    <div class="card-header">
-      <div class="card-tag">Dijital Kartvizit</div>
-      <div class="card-name">
+    <header class="card-header">
+      <div class="card-top">
+        <div class="card-tag" data-tr="Dijital Kartvizit" data-en="Digital Card">Dijital Kartvizit</div>
+        <div class="lang-toggle" role="group" aria-label="Dil / Language">
+          <button type="button" data-lang="tr" class="active">TR</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+      <h1 class="card-name">
         ALPAGUT AYKUT<span>TÜZEMEN</span>
-      </div>
+      </h1>
       <div class="card-roles">
-        <span class="card-role">AI Artist & Video Editor</span>
-        <span class="card-role">Motion Designer</span>
-        
+        <span class="card-role" lang="en">AI Artist & Video Editor</span>
+        <span class="card-role" lang="en">Motion Designer</span>
       </div>
+    </header>
+
+    <!-- Quick actions -->
+    <div class="card-actions">
+      <a href="aykut-tuzemen.vcf" download="Aykut-Tuzemen.vcf" class="action-btn primary">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
+        <span data-tr="Rehbere Kaydet" data-en="Save Contact">Rehbere Kaydet</span>
+      </a>
+      <a href="https://wa.me/905350761406" target="_blank" rel="noopener" class="action-btn">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="#ff6b35"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.45 9.45 0 0 1-4.82-1.32l-.35-.21-3.58.94.96-3.49-.23-.36A9.43 9.43 0 0 1 2.56 12c0-5.22 4.25-9.47 9.48-9.47 2.53 0 4.91.99 6.7 2.78a9.41 9.41 0 0 1 2.77 6.7c0 5.23-4.25 9.48-9.47 9.48zm8.06-17.54A11.33 11.33 0 0 0 12.04.62C5.76.62.65 5.73.65 12c0 2 .52 3.96 1.52 5.69L.55 23.38l5.82-1.53a11.36 11.36 0 0 0 5.66 1.44h.01c6.28 0 11.39-5.11 11.39-11.39 0-3.04-1.18-5.9-3.33-8.05z"/></svg>
+        WhatsApp
+      </a>
+      <button type="button" class="action-btn" id="share-btn">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+        <span data-tr="Paylaş" data-en="Share">Paylaş</span>
+      </button>
     </div>
 
     <div class="card-divider"></div>
@@ -305,83 +473,143 @@
 
       <a href="mailto:aykuttuzemen@gmail.com" class="contact-item">
         <div class="contact-icon">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
         </div>
         <div class="contact-info">
-          <div class="contact-label">Mail</div>
+          <div class="contact-label" lang="en">Mail</div>
           <div class="contact-value">aykuttuzemen@gmail.com</div>
         </div>
         <div class="contact-arrow">→</div>
       </a>
 
-      <a href="tel:+905350761406" class="contact-item" id="phone-link">
+      <a href="tel:+905350761406" class="contact-item">
         <div class="contact-icon">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.91-1.04a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6 6l.91-1.04a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.03z"/></svg>
         </div>
         <div class="contact-info">
-          <div class="contact-label">Telefon</div>
-          <div class="contact-value" id="phone-val">+90 535 076 14 06</div>
+          <div class="contact-label" data-tr="Telefon" data-en="Phone">Telefon</div>
+          <div class="contact-value">+90 535 076 14 06</div>
         </div>
         <div class="contact-arrow">→</div>
       </a>
 
-      <a href="https://www.linkedin.com/in/alpagut-aykut-t%C3%BCzemen-107927b5/" target="_blank" class="contact-item">
+      <a href="https://www.linkedin.com/in/alpagut-aykut-t%C3%BCzemen-107927b5/" target="_blank" rel="noopener" class="contact-item">
         <div class="contact-icon">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="#ff6b35"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="#ff6b35"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
         </div>
         <div class="contact-info">
-          <div class="contact-label">LinkedIn</div>
-          <div class="contact-value">linkedin.com/in/aykuttuzemen</div>
-        </div>
-        <div class="contact-arrow">→</div>
-      </a>
-
-      <a href="https://aykuttuzemen.com" target="_blank" class="contact-item">
-        <div class="contact-icon">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ff6b35" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        </div>
-        <div class="contact-info">
-          <div class="contact-label">Portfolio</div>
-          <div class="contact-value">aykuttuzemen.com</div>
+          <div class="contact-label" lang="en">LinkedIn</div>
+          <div class="contact-value">Alpagut Aykut Tüzemen</div>
         </div>
         <div class="contact-arrow">→</div>
       </a>
 
     </div>
+
+    <!-- Portfolio CTA -->
+    <a href="https://aykuttuzemen.com" class="card-portfolio">
+      <div>
+        <div class="card-portfolio-title" data-tr="Portfolyoyu Gör" data-en="View Portfolio">Portfolyoyu Gör</div>
+        <div class="card-portfolio-sub" data-tr="Showreel, masallar ve projeler · aykuttuzemen.com" data-en="Showreel, fairy tales & projects · aykuttuzemen.com">Showreel, masallar ve projeler · aykuttuzemen.com</div>
+      </div>
+      <div class="card-portfolio-arrow">→</div>
+    </a>
 
     <!-- Footer -->
-    <div class="card-footer">
-      <div class="card-footer-left">© 2025 AAT</div>
-      <a href="index.html" class="card-back">← Portfolyoya Dön</a>
-    </div>
-
-    <div class="card-prompt">
-      <span id="card-prompt-text"></span><span class="card-prompt-cursor">_</span>
-    </div>
+    <footer class="card-footer">
+      <div class="card-prompt">
+        <span id="card-prompt-text"></span><span class="card-prompt-cursor">_</span>
+      </div>
+      <div class="card-footer-left">© 2026 AAT</div>
+    </footer>
 
   </div>
-</div>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
+  var CARD_URL = 'https://aykuttuzemen.com/card.html';
+  var lang = 'tr';
+  try {
+    var saved = localStorage.getItem('card-lang');
+    if (saved === 'tr' || saved === 'en') lang = saved;
+    else if (!/^tr/i.test(navigator.language || '')) lang = 'en';
+  } catch (e) {
+    if (!/^tr/i.test(navigator.language || '')) lang = 'en';
+  }
+
+  var promptLines = {
+    tr: ["iletişime geçmeye hazır mısın?", "yeni projeler için müsaitim", "aykuttuzemen@gmail.com"],
+    en: ["ready to connect?", "available for new projects", "aykuttuzemen@gmail.com"]
+  };
+
+  function setLang(l) {
+    lang = l;
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-tr]').forEach(function (el) {
+      el.textContent = el.getAttribute('data-' + l);
+    });
+    document.querySelectorAll('.lang-toggle button').forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-lang') === l);
+    });
+    try { localStorage.setItem('card-lang', l); } catch (e) {}
+    ci = 0; li = 0; del = false;
+  }
+
+  document.querySelectorAll('.lang-toggle button').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast'), toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // Share: native share sheet, falls back to copying the link
+  document.getElementById('share-btn').addEventListener('click', function () {
+    var data = {
+      title: 'Alpagut Aykut Tüzemen',
+      text: lang === 'tr' ? 'Alpagut Aykut Tüzemen — dijital kartvizit' : 'Alpagut Aykut Tüzemen — digital card',
+      url: CARD_URL
+    };
+    if (navigator.share) {
+      navigator.share(data).catch(function () {});
+      return;
+    }
+    var done = function () { toast(lang === 'tr' ? 'Bağlantı kopyalandı' : 'Link copied'); };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(CARD_URL).then(done, function () { window.prompt('', CARD_URL); });
+    } else {
+      window.prompt('', CARD_URL);
+    }
+  });
+
   // Typewriter
-  var lines = ["iletişime geçmeye hazır mısın?", "ready to connect?", "aykuttuzemen@gmail.com"];
   var ci = 0, li = 0, del = false;
   var el = document.getElementById('card-prompt-text');
 
   function type() {
-    var cur = lines[li];
+    var lines = promptLines[lang];
+    var cur = lines[li % lines.length];
     if (!del) {
-      el.textContent = cur.slice(0, ci + 1);
+      el.textContent = '> ' + cur.slice(0, ci + 1);
       ci++;
-      if (ci === cur.length) { del = true; setTimeout(type, 2000); return; }
+      if (ci >= cur.length) { del = true; setTimeout(type, 2000); return; }
       setTimeout(type, 60);
     } else {
-      el.textContent = cur.slice(0, ci - 1);
+      el.textContent = '> ' + cur.slice(0, Math.max(ci - 1, 0));
       ci--;
-      if (ci === 0) { del = false; li = (li + 1) % lines.length; setTimeout(type, 500); return; }
+      if (ci <= 0) { del = false; li = (li + 1) % lines.length; setTimeout(type, 500); return; }
       setTimeout(type, 30);
     }
   }
+
+  setLang(lang);
   setTimeout(type, 1000);
 </script>
 </body>
